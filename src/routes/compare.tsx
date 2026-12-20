@@ -204,7 +204,7 @@ function ComparePage({ history, profile }: ComparePageProps) {
           )}
           <Link
             to="/scan"
-            className="bg-gradient-brand inline-flex h-9 items-center gap-1.5 rounded-[12px] px-4 text-xs font-semibold text-white shadow-[0_6px_18px_-6px_hsl(160_84%_39%/0.45)] transition-all hover:opacity-95 active:scale-[0.97]"
+            className="bg-gradient-brand inline-flex h-9 items-center gap-1.5 rounded-[12px] px-4 text-xs font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.97]"
           >
             <ScanLine className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
             <span>{t('compare.scanNewBtn')}</span>

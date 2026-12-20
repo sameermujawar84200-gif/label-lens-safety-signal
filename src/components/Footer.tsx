@@ -6,7 +6,7 @@ export function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer className="hidden border-t border-border bg-card pb-14 pt-16 text-sm text-muted-foreground md:block">
+    <footer className="hidden border-t border-border bg-card pb-14 pt-16 text-sm text-muted-foreground lg:block">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
@@ -14,7 +14,7 @@ export function Footer() {
               to="/"
               className="inline-flex items-center gap-2.5 font-display text-lg font-extrabold tracking-tight text-foreground"
             >
-              <span className="bg-gradient-brand flex h-8 w-8 items-center justify-center rounded-full text-white shadow-[0_4px_12px_-2px_hsl(160_84%_39%/0.45)]">
+              <span className="bg-gradient-brand flex h-8 w-8 items-center justify-center rounded-full text-white shadow-[var(--shadow-glow-primary)]">
                 <Leaf className="h-4 w-4" strokeWidth={2.2} aria-hidden="true" />
               </span>
               <span>{t('brand')}</span>

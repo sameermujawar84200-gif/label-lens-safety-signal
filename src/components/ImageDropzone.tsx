@@ -119,7 +119,7 @@ export function ImageDropzone({
         onDrop={handleDrop}
         className={`group relative flex flex-col items-center justify-center overflow-hidden rounded-[24px] border-2 border-dashed px-6 py-14 text-center transition-all duration-200 ${
           isDragging
-            ? 'border-primary bg-primary/8 shadow-[0_0_0_6px_hsl(160_84%_39%/0.14),0_20px_48px_-16px_hsl(160_84%_39%/0.35)]'
+            ? 'border-primary bg-primary/8 shadow-[var(--shadow-glow-primary)]'
             : 'border-primary/30 bg-muted/35 hover:border-primary/55 hover:bg-primary/4'
         }`}
       >

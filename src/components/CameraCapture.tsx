@@ -277,7 +277,7 @@ export function CameraCapture({
               <span className="absolute -right-0.5 -top-0.5 h-5 w-5 rounded-tr-lg border-r-2 border-t-2 border-emerald-400" />
               <span className="absolute -bottom-0.5 -left-0.5 h-5 w-5 rounded-bl-lg border-b-2 border-l-2 border-emerald-400" />
               <span className="absolute -bottom-0.5 -right-0.5 h-5 w-5 rounded-br-lg border-b-2 border-r-2 border-emerald-400" />
-              <div className="animate-laser-sweep h-0.5 w-full bg-primary shadow-[0_0_12px_hsl(160_84%_39%)]" />
+              <div className="animate-laser-sweep h-0.5 w-full bg-primary shadow-[var(--shadow-glow-primary)]" />
             </div>
           </div>
         )}

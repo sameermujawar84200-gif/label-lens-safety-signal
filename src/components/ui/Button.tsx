@@ -20,9 +20,9 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          'bg-primary text-primary-foreground shadow-[0_6px_20px_-6px_hsl(160_84%_39%/0.45)] hover:brightness-95',
+          'bg-primary text-primary-foreground shadow-[var(--shadow-glow-primary)] hover:brightness-95',
         gradient:
-          'bg-gradient-brand text-white shadow-[0_8px_24px_-8px_hsl(166_82%_38%/0.55)] hover:shadow-[0_12px_28px_-8px_hsl(166_82%_38%/0.65)]',
+          'bg-gradient-brand text-white shadow-[var(--shadow-glow-primary)] hover:shadow-[var(--shadow-glow-primary)]',
         secondary:
           'border border-border bg-card text-foreground shadow-[var(--shadow-soft)] hover:bg-muted/70',
         outline:

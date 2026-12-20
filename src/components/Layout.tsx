@@ -28,7 +28,7 @@ export function Layout({ theme, onToggleTheme, onOpenCommandPalette, children }:
         onToggleTheme={onToggleTheme}
         onOpenCommandPalette={onOpenCommandPalette}
       />
-      <main id="main-content" className="flex-1 pb-28 md:pb-12">
+      <main id="main-content" className="flex-1 pb-28 lg:pb-12">
         {children}
       </main>
       <Footer />

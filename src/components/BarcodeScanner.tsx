@@ -112,7 +112,7 @@ export function BarcodeScanner({
         />
         {scanning && (
           <div className="pointer-events-none absolute inset-6 rounded-xl border border-emerald-400/50">
-            <div className="animate-laser-sweep absolute inset-x-0 h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent shadow-[0_0_12px_hsl(160_84%_39%/0.9)]" />
+            <div className="animate-laser-sweep absolute inset-x-0 h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent shadow-[var(--shadow-glow-primary)]" />
           </div>
         )}
         {!scanning && (

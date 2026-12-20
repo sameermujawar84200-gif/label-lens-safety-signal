@@ -43,7 +43,7 @@ export function PWAInstallBanner() {
         >
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-start gap-3">
-              <span className="bg-gradient-brand flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] text-white shadow-[0_6px_16px_-4px_hsl(160_84%_39%/0.45)]">
+              <span className="bg-gradient-brand flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] text-white shadow-[var(--shadow-glow-primary)]">
                 <Download className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
               </span>
               <div className="min-w-0">

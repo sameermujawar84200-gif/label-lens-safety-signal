@@ -142,7 +142,7 @@ function ProfilePage({
                 data-testid={`family-member-tab-${member.id}`}
                 className={`cursor-pointer rounded-full border px-4 py-2 text-left text-xs font-semibold transition-all active:scale-[0.97] ${
                   selected
-                    ? 'bg-gradient-brand border-transparent text-white shadow-[0_6px_18px_-6px_hsl(160_84%_39%/0.45)]'
+                    ? 'bg-gradient-brand border-transparent text-white shadow-[var(--shadow-glow-primary)]'
                     : 'border-border bg-muted/60 text-foreground hover:bg-muted'
                 }`}
               >
@@ -210,7 +210,7 @@ function ProfilePage({
                 }}
                 className={`cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-all active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-ring ${
                   active
-                    ? 'bg-gradient-brand border-transparent text-white shadow-[0_6px_18px_-6px_hsl(160_84%_39%/0.45)]'
+                    ? 'bg-gradient-brand border-transparent text-white shadow-[var(--shadow-glow-primary)]'
                     : 'border-border bg-muted/60 text-foreground hover:bg-muted'
                 }`}
               >

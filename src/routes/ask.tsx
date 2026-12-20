@@ -678,7 +678,7 @@ function AskAiPage({ history, profile }: AskAiPageProps) {
           >
             {messages.length === 0 ? (
               <div className="mx-auto flex max-w-2xl flex-col items-center py-8 text-center">
-                <div className="bg-gradient-brand flex h-14 w-14 items-center justify-center rounded-[20px] text-white shadow-[0_12px_28px_-8px_hsl(160_84%_39%/0.5)]">
+                <div className="bg-gradient-brand flex h-14 w-14 items-center justify-center rounded-[20px] text-white shadow-[var(--shadow-glow-primary)]">
                   <Sparkles className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <h2 className="mt-5 font-display text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
@@ -728,7 +728,7 @@ function AskAiPage({ history, profile }: AskAiPageProps) {
                       <div
                         className={`max-w-[92%] px-4 py-3 sm:max-w-[85%] ${
                           isUser
-                            ? 'bg-gradient-brand rounded-[22px] rounded-br-[6px] text-white shadow-[0_6px_18px_-6px_hsl(160_84%_39%/0.45)]'
+                            ? 'bg-gradient-brand rounded-[22px] rounded-br-[6px] text-white shadow-[var(--shadow-glow-primary)]'
                             : msg.isError
                               ? 'rounded-[22px] rounded-bl-[6px] border border-harmful/25 bg-harmful-soft text-harmful-foreground'
                               : 'rounded-[22px] rounded-bl-[6px] border border-border bg-muted/55 text-foreground'

@@ -341,7 +341,7 @@ function ResultPage({
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('result.emptyDesc')}</p>
         <Link
           to="/scan"
-          className="bg-gradient-brand mt-6 inline-flex h-11 items-center rounded-[12px] px-5 text-sm font-semibold text-white shadow-[0_6px_18px_-4px_hsl(160_84%_39%/0.4)] transition-all hover:opacity-95 active:scale-[0.98]"
+          className="bg-gradient-brand mt-6 inline-flex h-11 items-center rounded-[12px] px-5 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.98]"
         >
           {t('result.backToScan')}
         </Link>
@@ -513,7 +513,7 @@ function ResultPage({
               to="/scan"
               search={{ mode: 'camera' }}
               data-testid="result-scan-back-btn"
-              className="bg-gradient-brand inline-flex h-10 shrink-0 items-center gap-2 rounded-[12px] px-4 text-xs font-semibold text-white shadow-[0_6px_18px_-4px_hsl(160_84%_39%/0.4)] transition-all hover:opacity-95 active:scale-[0.98]"
+              className="bg-gradient-brand inline-flex h-10 shrink-0 items-center gap-2 rounded-[12px] px-4 text-xs font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.98]"
             >
               <Camera className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
               <span>{t('smartScan.scanBackCtaBtn')}</span>
@@ -1424,7 +1424,7 @@ function ResultPage({
             </Link>
             <Link
               to="/scan"
-              className="bg-gradient-brand inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-xs font-semibold text-white shadow-[0_6px_18px_-6px_hsl(160_84%_39%/0.55)] transition-all active:scale-[0.97]"
+              className="bg-gradient-brand inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-xs font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all active:scale-[0.97]"
             >
               <Camera className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
               <span>{t('nav.scan')}</span>

@@ -823,7 +823,7 @@ function ScanPage({ onScanComplete, defaultHealthGoal, onLoadDemoSuite }: ScanPa
                   </div>
                 )}
                 <div className="pointer-events-none absolute inset-0 overflow-hidden">
-                  <div className="animate-laser-sweep h-1 w-full bg-gradient-to-r from-transparent via-primary to-transparent shadow-[0_0_16px_2px_hsl(160_84%_39%/0.9)]" />
+                  <div className="animate-laser-sweep h-1 w-full bg-gradient-to-r from-transparent via-primary to-transparent shadow-[var(--shadow-glow-primary)]" />
                 </div>
               </div>
 

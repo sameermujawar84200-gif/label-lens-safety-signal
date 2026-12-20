@@ -50,7 +50,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
             <button
               type="button"
               onClick={this.handleReload}
-              className="bg-gradient-brand mt-5 inline-flex h-10 cursor-pointer items-center justify-center gap-2 rounded-[12px] px-4 text-sm font-semibold text-white shadow-[0_6px_18px_-4px_hsl(160_84%_39%/0.4)] transition-all hover:opacity-95 active:scale-[0.98]"
+              className="bg-gradient-brand mt-5 inline-flex h-10 cursor-pointer items-center justify-center gap-2 rounded-[12px] px-4 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.98]"
             >
               <RefreshCw className="h-4 w-4" aria-hidden="true" />
               <span>Reload App</span>

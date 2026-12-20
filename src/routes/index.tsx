@@ -230,7 +230,7 @@ function LandingPage() {
               >
                 <Link
                   to="/scan"
-                  className="bg-gradient-brand inline-flex h-12 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] px-6 text-sm font-semibold text-white shadow-[0_10px_28px_-8px_hsl(160_84%_39%/0.6)] transition-all hover:shadow-[0_14px_32px_-8px_hsl(160_84%_39%/0.72)] active:scale-[0.97]"
+                  className="bg-gradient-brand inline-flex h-12 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] px-6 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:shadow-[var(--shadow-glow-primary)] active:scale-[0.97]"
                 >
                   <span>Scan a product</span>
                   <ArrowRight className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
@@ -322,7 +322,7 @@ function LandingPage() {
             {howSteps.map(({ key, icon: Icon, num }, idx) => (
               <FadeUp key={key} delay={idx * 0.08} className="relative">
                 <Card className="relative flex h-full flex-col items-center p-8 text-center">
-                  <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-[18px] bg-gradient-brand text-white shadow-[0_10px_24px_-6px_hsl(160_84%_39%/0.5)]">
+                  <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-[18px] bg-gradient-brand text-white shadow-[var(--shadow-glow-primary)]">
                     <Icon className="h-6 w-6" strokeWidth={1.9} aria-hidden="true" />
                   </div>
                   <span className="mt-4 font-mono text-xs font-bold text-primary tabular-nums">
@@ -768,7 +768,7 @@ function LandingPage() {
       {/* 12. Gradient CTA Banner with radial glow */}
       <section className="mx-auto max-w-[1200px] px-4 pb-16 sm:px-6 lg:pb-24">
         <FadeUp>
-          <div className="bg-gradient-brand relative overflow-hidden rounded-[28px] p-8 text-white shadow-[0_24px_56px_-18px_hsl(160_84%_35%/0.55)] sm:p-12 lg:p-14">
+          <div className="bg-gradient-brand relative overflow-hidden rounded-[28px] p-8 text-white shadow-[var(--shadow-glow-primary)] sm:p-12 lg:p-14">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-white/15 blur-3xl"

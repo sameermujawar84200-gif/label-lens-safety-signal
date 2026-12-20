@@ -313,7 +313,7 @@ function DashboardPage({ history, profile }: DashboardPageProps) {
           <div className="flex flex-wrap items-center gap-2.5">
             <Link
               to="/scan"
-              className="bg-gradient-brand inline-flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] px-4 text-xs font-semibold text-white shadow-[0_8px_22px_-8px_hsl(160_84%_36%/0.6)] transition-all hover:-translate-y-0.5 active:scale-[0.97]"
+              className="bg-gradient-brand inline-flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] px-4 text-xs font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:-translate-y-0.5 active:scale-[0.97]"
             >
               <ScanLine className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
               <span>{t('nav.scanCta', 'Scan product')}</span>

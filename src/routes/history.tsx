@@ -269,7 +269,7 @@ function HistoryPage({
             </Button>
             <Link
               to="/scan"
-              className="bg-gradient-brand inline-flex h-10 items-center rounded-[12px] px-4 text-sm font-semibold text-white shadow-[0_6px_18px_-4px_hsl(160_84%_39%/0.4)] transition-all hover:opacity-95 active:scale-[0.98]"
+              className="bg-gradient-brand inline-flex h-10 items-center rounded-[12px] px-4 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.98]"
             >
               {t('nav.scanCta')}
             </Link>

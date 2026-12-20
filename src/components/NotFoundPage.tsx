@@ -18,7 +18,7 @@ export function NotFoundPage() {
       <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
         <Link
           to="/"
-          className="bg-gradient-brand inline-flex h-11 items-center rounded-[12px] px-6 text-sm font-semibold text-white shadow-[0_8px_24px_-6px_hsl(160_84%_39%/0.45)] transition-all hover:opacity-95 active:scale-[0.97]"
+          className="bg-gradient-brand inline-flex h-11 items-center rounded-[12px] px-6 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:opacity-95 active:scale-[0.97]"
         >
           {t('notFound.homeBtn')}
         </Link>

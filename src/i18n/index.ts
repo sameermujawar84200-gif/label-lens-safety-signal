@@ -7,6 +7,7 @@ import { phase2Translations } from './phase2';
 import { phase3Translations } from './phase3';
 import { elevationTranslations } from './elevation';
 import { redesignTranslations } from './redesign';
+import { freshUiTranslations } from './freshUi';
 import { SupportedLanguage } from '../types/ingredient';
 
 const LANGUAGE_STORAGE_KEY = 'labelsense_language';
@@ -54,7 +55,8 @@ i18n.use(initReactI18next).init({
         phase2Translations.en,
         phase3Translations.en,
         redesignTranslations.en,
-        elevationTranslations.en
+        elevationTranslations.en,
+        freshUiTranslations.en
       ),
     },
     hi: {
@@ -63,7 +65,8 @@ i18n.use(initReactI18next).init({
         phase2Translations.hi,
         phase3Translations.hi,
         redesignTranslations.hi,
-        elevationTranslations.hi
+        elevationTranslations.hi,
+        freshUiTranslations.hi
       ),
     },
     mr: {
@@ -72,7 +75,8 @@ i18n.use(initReactI18next).init({
         phase2Translations.mr,
         phase3Translations.mr,
         redesignTranslations.mr,
-        elevationTranslations.mr
+        elevationTranslations.mr,
+        freshUiTranslations.mr
       ),
     },
   },
