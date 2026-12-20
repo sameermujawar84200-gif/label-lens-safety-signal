@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code: pages, components, i18n (en/hi/mr), scoring and FSSAI logic",
+    "source": "Vite + React Router SPA",
+    "outcome": "migrate to TanStack Start routes",
+    "status": "verified",
+    "next_action": "live camera capture and barcode camera not exercisable in sandbox; confirm on a phone"
+  },
+  {
+    "capability": "schema / records",
+    "source": "none (browser localStorage + IndexedDB only; Firebase files are unused drafts)",
+    "outcome": "keep on-device storage as in source",
+    "status": "not_applicable",
+    "next_action": "none"
+  },
+  {
+    "capability": "auth identities / authorization",
+    "source": "none",
+    "outcome": "none",
+    "status": "not_applicable",
+    "next_action": "none"
+  },
+  {
+    "capability": "AI: label OCR, frame detection, ingredient analysis, explain, ask, compare verdict, chat (streamed), spoken summary, translate",
+    "source": "Express /api/gemini/* with AI Studio injected GEMINI_API_KEY",
+    "outcome": "same /api/gemini/* paths as TanStack server route, same Gemini models through Lovable AI Gateway",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "AI: text to speech",
+    "source": "/api/gemini/tts (gemini-3.8-flash-lite-tts)",
+    "outcome": "same model through Lovable AI Gateway speech",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "external provider: Open Food Facts barcode lookup and search",
+    "source": "/api/barcode/:code, /api/off/search",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "/api/health",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "secrets",
+    "source": "GEMINI_API_KEY (platform injected by AI Studio)",
+    "outcome": "replaced by managed LOVABLE_API_KEY; no user key needed",
+    "status": "done",
+    "next_action": "none"
+  },
+  {
+    "capability": "installable app + offline shell",
+    "source": "vite-plugin-pwa",
+    "outcome": "manifest + guarded service worker (published site only)",
+    "status": "built",
+    "next_action": "offline mode can only be confirmed on the published site"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "demo product photos in repo",
+    "outcome": "public/demo kept; alternative photos moved to CDN assets",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "webhooks / schedules / callbacks",
+    "source": "none",
+    "outcome": "none",
+    "status": "not_applicable",
+    "next_action": "none"
+  },
+  {
+    "capability": "cutover",
+    "source": "none",
+    "outcome": "none",
+    "status": "not_applicable",
+    "next_action": "none"
+  },
+  {
+    "capability": "verification",
+    "source": "-",
+    "outcome": "build, tests, browser run",
+    "status": "verified",
+    "next_action": "none"
+  }
+]

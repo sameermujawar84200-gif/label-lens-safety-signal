@@ -1,0 +1,253 @@
+{
+  "brand": "LabelSense",
+  "nav": {
+    "home": "Home",
+    "scan": "Scan",
+    "compare": "Compare",
+    "history": "History",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "scanCta": "Scan Label",
+    "languageLabel": "Language",
+    "themeLight": "Switch to light mode",
+    "themeDark": "Switch to dark mode"
+  },
+  "footer": {
+    "tagline": "Clear packaged-food ingredient intelligence grounded in FSSAI standards.",
+    "explore": "Explore",
+    "company": "Information",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "privacy": "Privacy & Disclaimer",
+    "rights": "Gemini Vision OCR · 202-item FSSAI INS reference · Educational guidance only."
+  },
+  "landing": {
+    "heroKicker": "FSSAI Additive & Allergen Intelligence",
+    "heroTitle": "Know every ingredient inside the packet before you eat.",
+    "heroSubtitle": "Capture any packaged food label to inspect FSSAI INS codes, nutrition density, and personalized allergy conflicts in English, Hindi, or Marathi.",
+    "primaryCta": "Scan a Food Label",
+    "secondaryCta": "Try Sample Analysis",
+    "proofStrip": {
+      "additivesLabel": "FSSAI INS Database",
+      "additivesValue": "202 Additives",
+      "languagesLabel": "Multilingual UI",
+      "languagesValue": "EN · हिं · मरा",
+      "alertsLabel": "Personal Profiles",
+      "alertsValue": "8 Allergens · 8 Diets",
+      "modeLabel": "AI Label Engine",
+      "modeValue": "Gemini + Barcode + FSSAI"
+    },
+    "featuresTitle": "Built for everyday grocery decisions",
+    "featuresSubtitle": "A focused set of tools to decode complex ingredient lists without guesswork.",
+    "features": {
+      "scanTitle": "01. Camera & Label Capture",
+      "scanDesc": "Snap a back-of-pack label using your live camera or drag and drop a photo for immediate parsing.",
+      "fssaiTitle": "02. 202-Item FSSAI INS Reference",
+      "fssaiDesc": "Every INS code is mapped to Safe, Caution, or Harmful ratings with concise health context.",
+      "allergyTitle": "03. Personalized Allergy & Diet Alerts",
+      "allergyDesc": "Flag gluten, lactose, nuts, soy, sulfites, or strict Vegetarian, Vegan, and Jain preferences automatically.",
+      "compareTitle": "04. Side-by-Side Product Comparison",
+      "compareDesc": "Put two packaged snacks next to each other to compare added sugar, sodium, fibre, and additive load."
+    },
+    "howTitle": "How LabelSense works in three steps",
+    "steps": {
+      "step1Title": "01. Capture or Load a Label",
+      "step1Desc": "Use your device camera, drop a label image, or load one of the three curated packaged-food demos.",
+      "step2Title": "02. Inspect Score & Additives",
+      "step2Desc": "Review the 0–100 health score gauge, nutrition bars, and color-coded FSSAI additive notes.",
+      "step3Title": "03. Match Against Your Profile",
+      "step3Desc": "Save your allergies and dietary rules locally so warnings highlight automatically on every scan."
+    },
+    "demoBannerTitle": "Want to see a full ingredient breakdown right now?",
+    "demoBannerDesc": "Load our sample Spiced Masala Instant Noodles or Oat Digestive Biscuits report with full nutrition and FSSAI INS annotations.",
+    "demoBannerCta": "Open Interactive Demo",
+    "faqPreviewTitle": "Common questions",
+    "faqPreviewLink": "View all FAQs"
+  },
+  "scan": {
+    "title": "Scan Food Label",
+    "subtitle": "Capture a photo with your camera, drop a label image, or try a pre-loaded packaged product.",
+    "tabCamera": "Live Camera",
+    "tabUpload": "Upload Image",
+    "cameraStart": "Start Camera",
+    "cameraStop": "Stop Camera",
+    "cameraCapture": "Capture Frame",
+    "cameraFallbackTitle": "Camera access unavailable or paused",
+    "cameraFallbackDesc": "Allow camera permission in your browser, or switch to Upload Image or Try Demo Product below.",
+    "dropTitle": "Drop a food label image here, or browse",
+    "dropSubtitle": "Supports JPG, PNG, and WEBP label photos",
+    "browseFiles": "Choose Image File",
+    "clearImage": "Remove Image",
+    "analyzeImage": "Analyze Uploaded Label",
+    "demoSectionTitle": "Try a demo product",
+    "demoSectionDesc": "Load a sample biscuit, almond drink, or noodle pack to edit ingredients or inspect full AI scoring.",
+    "tryDemoBtn": "Try demo product",
+    "analyzingTitle": "Analyzing ingredient list & FSSAI codes...",
+    "analyzingDesc": "Matching INS numbers, nutrition values, and your saved dietary profile."
+  },
+  "result": {
+    "backToScan": "Scan another product",
+    "compareBtn": "Compare product",
+    "editProfileBtn": "Edit allergy profile",
+    "scoreLabel": "Overall Health Score",
+    "scoreGood": "Clean Choice",
+    "scoreModerate": "Consume in Moderation",
+    "scorePoor": "High Processing / Limit",
+    "fssaiLicense": "FSSAI Lic.",
+    "servingSize": "Serving",
+    "dietTags": {
+      "veg": "Vegetarian",
+      "vegan": "Vegan",
+      "jain": "Jain Friendly",
+      "notJain": "Contains Root Ingredients"
+    },
+    "allergenBannerTitle": "Personal Profile Alert",
+    "allergenSafeBanner": "No conflicts with your saved allergy or diet profile.",
+    "allergenMatchPrefix": "Conflicts detected:",
+    "ingredientsTitle": "Ingredients & FSSAI Additive Breakdown",
+    "safetyCounts": {
+      "safe": "Safe",
+      "caution": "Caution",
+      "harmful": "Harmful",
+      "unverified": "Unverified / needs checking",
+      "unverifiedShort": "Unverified"
+    },
+    "nutritionTitle": "Nutrition per Serving",
+    "dailyLimitPrefix": "of daily limit",
+    "emptyTitle": "No scan result selected",
+    "emptyDesc": "Scan a food label or select a demo product to inspect ingredients and nutrition."
+  },
+  "compare": {
+    "title": "Compare Products",
+    "subtitle": "Select two packaged products to compare health scores, macros, and additive risk side-by-side.",
+    "productA": "Product A",
+    "productB": "Product B",
+    "winnerBanner": "Healthier overall option:",
+    "tieBanner": "Both products share the same overall health score.",
+    "metric": "Metric",
+    "better": "Better",
+    "tie": "Tie",
+    "additivesCount": "Caution / Harmful Additives"
+  },
+  "history": {
+    "title": "Scan History",
+    "subtitle": "Your recent label analyses stored locally in this browser.",
+    "searchPlaceholder": "Search by product name, brand, or ingredient...",
+    "filterAll": "All Scores",
+    "filterGood": "Good (75+)",
+    "filterModerate": "Moderate (50–74)",
+    "filterPoor": "Limit (<50)",
+    "clearAll": "Clear History",
+    "deleteItem": "Delete scan",
+    "viewReport": "View Report",
+    "emptyTitle": "No matching scans found",
+    "emptyDesc": "Try adjusting your search filter or scan a new food label."
+  },
+  "dashboard": {
+    "title": "Nutrition & FSSAI Dashboard",
+    "subtitle": "Overview of your saved scans alongside the searchable 202-item FSSAI INS additive index.",
+    "kpiTotalScans": "Saved Scans",
+    "kpiAvgScore": "Average Health Score",
+    "kpiAdditivesIndexed": "FSSAI Additives Indexed",
+    "kpiFlaggedProfiles": "Active Profile Filters",
+    "fssaiTitle": "202-Item FSSAI Additive Explorer",
+    "fssaiSearchPlaceholder": "Search additive name or INS number (e.g., INS 319, Tartrazine)...",
+    "allCategories": "All Categories",
+    "allSafety": "All Safety Levels",
+    "showingCount": "Showing {{count}} of {{total}} additives",
+    "tableName": "Additive Name",
+    "tableIns": "INS Number",
+    "tableCategory": "Category",
+    "tableSafety": "Safety Level",
+    "tableNote": "Regulatory & Health Note"
+  },
+  "profile": {
+    "title": "Allergy & Diet Profile",
+    "subtitle": "Select your allergies and dietary preferences. Settings save automatically in localStorage and trigger live alerts on scan results.",
+    "allergiesTitle": "Allergens to Flag",
+    "dietsTitle": "Dietary & Nutrition Preferences",
+    "saveBtn": "Save Preferences",
+    "resetBtn": "Reset to Default",
+    "savedToast": "Preferences saved to your browser.",
+    "previewTitle": "How this affects your scans",
+    "previewEmpty": "No allergies or strict diets selected yet. Choose options above to personalize alerts.",
+    "allergenLabels": {
+      "nuts": "Tree Nuts (Almonds, Cashews)",
+      "peanuts": "Peanuts",
+      "lactose": "Dairy / Lactose",
+      "gluten": "Wheat / Gluten",
+      "soy": "Soy / Soy Lecithin",
+      "sesame": "Sesame",
+      "sulfites": "Sulfites (INS 220–226)",
+      "mustard": "Mustard"
+    },
+    "dietLabels": {
+      "vegetarian": "Strict Vegetarian",
+      "vegan": "Vegan (No Dairy/Honey/Lac)",
+      "jain": "Jain (No Root Vegetables)",
+      "glutenFree": "Gluten-Free",
+      "lactoseFree": "Lactose-Free",
+      "nutFree": "Nut-Free",
+      "lowSugar": "Low Sugar (≤ 4g / serving)",
+      "lowSodium": "Low Sodium (≤ 300mg / serving)"
+    }
+  },
+  "about": {
+    "title": "About LabelSense",
+    "subtitle": "Helping shoppers read past front-of-pack marketing claims.",
+    "missionTitle": "Why we built this",
+    "missionBody": "Packaged food labels often hide synthetic dyes, sulfites, and excess sodium behind unfamiliar INS numbers. LabelSense translates regulatory additive codes and nutrition panels into clear, actionable English, Hindi, and Marathi guidance.",
+    "scoringTitle": "How our scoring works",
+    "scoringBody": "Products are evaluated on whole-food ingredient density, added sugar, sodium, saturated fat, dietary fibre, and the presence of caution or harmful FSSAI additives."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Report an incorrect INS code, suggest a local packaged product, or share feedback.",
+    "nameLabel": "Full Name",
+    "emailLabel": "Email Address",
+    "topicLabel": "Topic",
+    "messageLabel": "Message",
+    "submitBtn": "Send Message",
+    "successTitle": "Message received",
+    "successDesc": "Thank you for writing in. Your feedback has been saved locally in this browser.",
+    "errorRequired": "Please complete all fields with a valid email address."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers about FSSAI additive ratings, privacy, and Phase 2 AI integration.",
+    "items": [
+      {
+        "q": "What are INS numbers on Indian food labels?",
+        "a": "INS stands for International Numbering System, adopted by FSSAI to uniquely identify food additives like colours, preservatives, emulsifiers, and sweeteners."
+      },
+      {
+        "q": "Are my allergy and diet settings stored securely?",
+        "a": "Yes. Your allergy selections, health goals, and scan history stay inside your browser's localStorage. Only label photos or ingredient queries are sent through the backend AI proxy when you analyze."
+      },
+      {
+        "q": "How does LabelSense combine FSSAI rules with Gemini AI?",
+        "a": "Every scan first matches INS and E-numbers locally against our 202-item FSSAI index, then merges Gemini Vision OCR and localized ingredient analysis with your personal allergen and Health Goal rules."
+      },
+      {
+        "q": "Does a Caution rating mean the additive is illegal?",
+        "a": "No. Caution means the additive is FSSAI-permitted within limits, but sensitive groups or frequent consumers may wish to moderate intake."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy & Medical Disclaimer",
+    "subtitle": "Important information on data storage and nutritional guidance.",
+    "privacyHeading": "1. Local Profile & Secure AI Proxy",
+    "privacyBody": "Allergy profiles, dietary toggles, theme mode, language choice, and scan history remain in localStorage on your device. Label images and ingredient text are proxied via the server so API keys never reach your browser.",
+    "disclaimerHeading": "2. Nutritional & Allergy Disclaimer",
+    "disclaimerBody": "LabelSense provides educational ingredient summaries based on public FSSAI INS references and sample datasets. Always inspect the physical manufacturer packaging for severe life-threatening allergies and consult a qualified clinician for medical dietary advice."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "desc": "The page you are looking for does not exist or has been moved.",
+    "homeBtn": "Go to Home",
+    "scanBtn": "Open Scanner"
+  }
+}

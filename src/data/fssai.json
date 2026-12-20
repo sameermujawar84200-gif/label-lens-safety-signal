@@ -1,0 +1,3880 @@
+[
+  {
+    "name": "Curcumin",
+    "alternativeNames": [
+      "E100(i)",
+      "E 100(i)",
+      "E100",
+      "INS 100",
+      "INS-100(i)",
+      "INS100(i)",
+      "Curcuminoids",
+      "Turmeric Yellow",
+      "Natural Yellow 3"
+    ],
+    "insNumber": "INS 100(i)",
+    "insCode": "INS 100(i)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural yellow pigment from turmeric; widely permitted by FSSAI."
+  },
+  {
+    "name": "Turmeric",
+    "alternativeNames": [
+      "E100(ii)",
+      "E 100(ii)",
+      "E100",
+      "INS 100",
+      "INS-100(ii)",
+      "INS100(ii)",
+      "Haldi Extract",
+      "Curcuma Longa",
+      "Turmeric Oleoresin"
+    ],
+    "insNumber": "INS 100(ii)",
+    "insCode": "INS 100(ii)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Whole spice extract used as natural yellow food colouring."
+  },
+  {
+    "name": "Riboflavin",
+    "alternativeNames": [
+      "E101(i)",
+      "E 101(i)",
+      "E101",
+      "INS 101",
+      "INS-101(i)",
+      "INS101(i)",
+      "Vitamin B2",
+      "Lactoflavin"
+    ],
+    "insNumber": "INS 101(i)",
+    "insCode": "INS 101(i)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Vitamin B2 used as a safe yellow food colour and nutrient."
+  },
+  {
+    "name": "Riboflavin 5'-Phosphate Sodium",
+    "alternativeNames": [
+      "E101(ii)",
+      "E 101(ii)",
+      "E101",
+      "INS 101",
+      "INS-101(ii)",
+      "INS101(ii)"
+    ],
+    "insNumber": "INS 101(ii)",
+    "insCode": "INS 101(ii)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Water-soluble form of Vitamin B2; safe within GMP limits."
+  },
+  {
+    "name": "Tartrazine",
+    "alternativeNames": [
+      "E102",
+      "E 102",
+      "INS-102",
+      "INS102",
+      "FD&C Yellow No. 5",
+      "FD&C Yellow 5",
+      "Acid Yellow 23",
+      "CI 19140"
+    ],
+    "insNumber": "INS 102",
+    "insCode": "INS 102",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic azo yellow dye; may trigger hyperactivity or allergic reactions in sensitive individuals. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic azo yellow dye; may trigger hyperactivity or allergic reactions in sensitive individuals."
+  },
+  {
+    "name": "Quinoline Yellow",
+    "alternativeNames": [
+      "E104",
+      "E 104",
+      "INS-104",
+      "INS104",
+      "FD&C Yellow No. 10",
+      "D&C Yellow 10",
+      "CI 47005"
+    ],
+    "insNumber": "INS 104",
+    "insCode": "INS 104",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic coal-tar yellow dye; restricted limits under FSSAI and linked to sensitivity. Moderate intake is advised for sensitive consumers.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic coal-tar yellow dye; restricted limits under FSSAI and linked to sensitivity."
+  },
+  {
+    "name": "Sunset Yellow FCF",
+    "alternativeNames": [
+      "E110",
+      "E 110",
+      "INS-110",
+      "INS110",
+      "FD&C Yellow No. 6",
+      "Orange Yellow S",
+      "CI 15985"
+    ],
+    "insNumber": "INS 110",
+    "insCode": "INS 110",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic orange-yellow azo dye; high intake linked to asthma and child hyperactivity. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic orange-yellow azo dye; high intake linked to asthma and child hyperactivity."
+  },
+  {
+    "name": "Cochineal / Carminic Acid",
+    "alternativeNames": [
+      "E120",
+      "E 120",
+      "INS-120",
+      "INS120",
+      "Cochineal",
+      "Carminic Acid",
+      "Carmine",
+      "Natural Red 4"
+    ],
+    "insNumber": "INS 120",
+    "insCode": "INS 120",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Insect-derived red pigment; non-vegetarian and potential allergen. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Insect-derived red pigment; non-vegetarian and potential allergen."
+  },
+  {
+    "name": "Carmoisine (Azorubine)",
+    "alternativeNames": [
+      "E122",
+      "E 122",
+      "INS-122",
+      "INS122",
+      "Carmoisine",
+      "Azorubine",
+      "Acid Red 14"
+    ],
+    "insNumber": "INS 122",
+    "insCode": "INS 122",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic red azo dye; strictly capped in confectionery and beverages. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic red azo dye; strictly capped in confectionery and beverages."
+  },
+  {
+    "name": "Amaranth",
+    "alternativeNames": [
+      "E123",
+      "E 123",
+      "INS-123",
+      "INS123"
+    ],
+    "insNumber": "INS 123",
+    "insCode": "INS 123",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic red dye restricted to specific products due to toxicity concerns. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic red dye restricted to specific products due to toxicity concerns."
+  },
+  {
+    "name": "Ponceau 4R",
+    "alternativeNames": [
+      "E124",
+      "E 124",
+      "INS-124",
+      "INS124",
+      "Cochineal Red A",
+      "New Coccine",
+      "Acid Red 18"
+    ],
+    "insNumber": "INS 124",
+    "insCode": "INS 124",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic strawberry-red azo dye; associated with intolerance in aspirin-sensitive people. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic strawberry-red azo dye; associated with intolerance in aspirin-sensitive people."
+  },
+  {
+    "name": "Erythrosine",
+    "alternativeNames": [
+      "E127",
+      "E 127",
+      "INS-127",
+      "INS127",
+      "FD&C Red No. 3",
+      "Red No. 3"
+    ],
+    "insNumber": "INS 127",
+    "insCode": "INS 127",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Iodine-containing cherry-pink dye; excessive intake affects thyroid balance. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Iodine-containing cherry-pink dye; excessive intake affects thyroid balance."
+  },
+  {
+    "name": "Allura Red AC",
+    "alternativeNames": [
+      "E129",
+      "E 129",
+      "INS-129",
+      "INS129",
+      "FD&C Red No. 40",
+      "Allura Red"
+    ],
+    "insNumber": "INS 129",
+    "insCode": "INS 129",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic red azo dye used in snacks and drinks; caution for children. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic red azo dye used in snacks and drinks; caution for children."
+  },
+  {
+    "name": "Indigo Carmine",
+    "alternativeNames": [
+      "E132",
+      "E 132",
+      "INS-132",
+      "INS132",
+      "FD&C Blue No. 2",
+      "Indigotine"
+    ],
+    "insNumber": "INS 132",
+    "insCode": "INS 132",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic blue dye; generally tolerated at low levels but best moderated. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic blue dye; generally tolerated at low levels but best moderated."
+  },
+  {
+    "name": "Brilliant Blue FCF",
+    "alternativeNames": [
+      "E133",
+      "E 133",
+      "INS-133",
+      "INS133",
+      "FD&C Blue No. 1",
+      "Acid Blue 9"
+    ],
+    "insNumber": "INS 133",
+    "insCode": "INS 133",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic blue colour; low absorption but occasional skin or respiratory sensitivity. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic blue colour; low absorption but occasional skin or respiratory sensitivity."
+  },
+  {
+    "name": "Chlorophylls",
+    "alternativeNames": [
+      "E140",
+      "E 140",
+      "INS-140",
+      "INS140"
+    ],
+    "insNumber": "INS 140",
+    "insCode": "INS 140",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural green plant pigment extracted from edible leaves and grass."
+  },
+  {
+    "name": "Copper Chlorophyllin",
+    "alternativeNames": [
+      "E141(ii)",
+      "E 141(ii)",
+      "E141",
+      "INS 141",
+      "INS-141(ii)",
+      "INS141(ii)"
+    ],
+    "insNumber": "INS 141(ii)",
+    "insCode": "INS 141(ii)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Stabilized green pigment permitted in confectionery and beverages."
+  },
+  {
+    "name": "Fast Green FCF",
+    "alternativeNames": [
+      "E143",
+      "E 143",
+      "INS-143",
+      "INS143"
+    ],
+    "insNumber": "INS 143",
+    "insCode": "INS 143",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic sea-green dye with restricted FSSAI maximum limits. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic sea-green dye with restricted FSSAI maximum limits."
+  },
+  {
+    "name": "Caramel I (Plain)",
+    "alternativeNames": [
+      "E150a",
+      "E 150a",
+      "INS-150a",
+      "INS150a",
+      "Caramel I",
+      "Plain",
+      "Plain Caramel",
+      "Class I Caramel",
+      "Caramel Colour"
+    ],
+    "insNumber": "INS 150a",
+    "insCode": "INS 150a",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "Heated sugar caramel colour without ammonium or sulfite reagents.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Heated sugar caramel colour without ammonium or sulfite reagents."
+  },
+  {
+    "name": "Caramel II (Caustic Sulfite)",
+    "alternativeNames": [
+      "E150b",
+      "E 150b",
+      "INS-150b",
+      "INS150b",
+      "Caramel II",
+      "Caustic Sulfite",
+      "Caustic Sulfite Caramel",
+      "Class II Caramel"
+    ],
+    "insNumber": "INS 150b",
+    "insCode": "INS 150b",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Contains trace sulfites; caution for sulfite-sensitive individuals. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Contains trace sulfites; caution for sulfite-sensitive individuals."
+  },
+  {
+    "name": "Caramel III (Ammonia Caramel)",
+    "alternativeNames": [
+      "E150c",
+      "E 150c",
+      "INS-150c",
+      "INS150c",
+      "Caramel III",
+      "Ammonia Caramel",
+      "Class III Caramel"
+    ],
+    "insNumber": "INS 150c",
+    "insCode": "INS 150c",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Common in baked goods and soy sauces; monitor high consumption. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Common in baked goods and soy sauces; monitor high consumption."
+  },
+  {
+    "name": "Caramel IV (Sulfite Ammonia)",
+    "alternativeNames": [
+      "E150d",
+      "E 150d",
+      "INS-150d",
+      "INS150d",
+      "Caramel IV",
+      "Sulfite Ammonia",
+      "Sulfite Ammonia Caramel",
+      "Class IV Caramel"
+    ],
+    "insNumber": "INS 150d",
+    "insCode": "INS 150d",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "caution",
+    "warnings": "Used in colas; regulated for 4-MEI byproduct levels under FSSAI. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Used in colas; regulated for 4-MEI byproduct levels under FSSAI."
+  },
+  {
+    "name": "Brilliant Black PN",
+    "alternativeNames": [
+      "E151",
+      "E 151",
+      "INS-151",
+      "INS151"
+    ],
+    "insNumber": "INS 151",
+    "insCode": "INS 151",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic diazo black colour banned in several jurisdictions; avoid frequent intake. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic diazo black colour banned in several jurisdictions; avoid frequent intake."
+  },
+  {
+    "name": "Vegetable Carbon",
+    "alternativeNames": [
+      "E153",
+      "E 153",
+      "INS-153",
+      "INS153"
+    ],
+    "insNumber": "INS 153",
+    "insCode": "INS 153",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Food-grade activated charcoal pigment from plant matter."
+  },
+  {
+    "name": "Brown HT",
+    "alternativeNames": [
+      "E155",
+      "E 155",
+      "INS-155",
+      "INS155"
+    ],
+    "insNumber": "INS 155",
+    "insCode": "INS 155",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic brown azo dye; avoid in children's snacks. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic brown azo dye; avoid in children's snacks."
+  },
+  {
+    "name": "Beta-Carotene",
+    "alternativeNames": [
+      "E160a(i)",
+      "E 160a(i)",
+      "E160a",
+      "INS 160a",
+      "INS-160a(i)",
+      "INS160a(i)",
+      "Beta Carotene",
+      "Provitamin A"
+    ],
+    "insNumber": "INS 160a(i)",
+    "insCode": "INS 160a(i)",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural provitamin A orange pigment found in carrots."
+  },
+  {
+    "name": "Annatto Extracts",
+    "alternativeNames": [
+      "E160b",
+      "E 160b",
+      "INS-160b",
+      "INS160b",
+      "Bixin",
+      "Norbixin",
+      "Annatto"
+    ],
+    "insNumber": "INS 160b",
+    "insCode": "INS 160b",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural yellow-orange colour from achiote seeds; rare mild sensitivity."
+  },
+  {
+    "name": "Paprika Extract",
+    "alternativeNames": [
+      "E160c",
+      "E 160c",
+      "INS-160c",
+      "INS160c",
+      "Capsanthin",
+      "Paprika Oleoresin"
+    ],
+    "insNumber": "INS 160c",
+    "insCode": "INS 160c",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural red-orange pigment from sweet capsicum peppers."
+  },
+  {
+    "name": "Lycopene",
+    "alternativeNames": [
+      "E160d",
+      "E 160d",
+      "INS-160d",
+      "INS160d"
+    ],
+    "insNumber": "INS 160d",
+    "insCode": "INS 160d",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural antioxidant red pigment from tomatoes."
+  },
+  {
+    "name": "Beta-Apo-8'-Carotenal",
+    "alternativeNames": [
+      "E160e",
+      "E 160e",
+      "INS-160e",
+      "INS160e"
+    ],
+    "insNumber": "INS 160e",
+    "insCode": "INS 160e",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Carotenoid orange pigment safe within FSSAI limits."
+  },
+  {
+    "name": "Lutein",
+    "alternativeNames": [
+      "E161b",
+      "E 161b",
+      "INS-161b",
+      "INS161b"
+    ],
+    "insNumber": "INS 161b",
+    "insCode": "INS 161b",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural marigold carotenoid beneficial for eye health."
+  },
+  {
+    "name": "Beetroot Red (Betanin)",
+    "alternativeNames": [
+      "E162",
+      "E 162",
+      "INS-162",
+      "INS162",
+      "Beetroot Red",
+      "Betanin",
+      "Beet Red"
+    ],
+    "insNumber": "INS 162",
+    "insCode": "INS 162",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural red-purple pigment extracted from red beets."
+  },
+  {
+    "name": "Anthocyanins",
+    "alternativeNames": [
+      "E163",
+      "E 163",
+      "INS-163",
+      "INS163"
+    ],
+    "insNumber": "INS 163",
+    "insCode": "INS 163",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural antioxidant pigments from berries, grapes, and purple cabbage."
+  },
+  {
+    "name": "Titanium Dioxide",
+    "alternativeNames": [
+      "E171",
+      "E 171",
+      "INS-171",
+      "INS171",
+      "TiO2",
+      "Pigment White 6"
+    ],
+    "insNumber": "INS 171",
+    "insCode": "INS 171",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "harmful",
+    "warnings": "White mineral whitener; restricted in EU over nanoparticle accumulation concerns. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "White mineral whitener; restricted in EU over nanoparticle accumulation concerns."
+  },
+  {
+    "name": "Iron Oxides",
+    "alternativeNames": [
+      "E172",
+      "E 172",
+      "INS-172",
+      "INS172"
+    ],
+    "insNumber": "INS 172",
+    "insCode": "INS 172",
+    "category": "Colour",
+    "purpose": "Adds or restores visual colour uniformity to packaged foods and beverages.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Insoluble mineral pigments passing unabsorbed through digestion."
+  },
+  {
+    "name": "Sorbic Acid",
+    "alternativeNames": [
+      "E200",
+      "E 200",
+      "INS-200",
+      "INS200"
+    ],
+    "insNumber": "INS 200",
+    "insCode": "INS 200",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Widely used mild antimicrobial preservative inhibiting yeast and mould."
+  },
+  {
+    "name": "Sodium Sorbate",
+    "alternativeNames": [
+      "E201",
+      "E 201",
+      "INS-201",
+      "INS201"
+    ],
+    "insNumber": "INS 201",
+    "insCode": "INS 201",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Less stable sorbate salt; rarely used in modern FSSAI formulations. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Less stable sorbate salt; rarely used in modern FSSAI formulations."
+  },
+  {
+    "name": "Potassium Sorbate",
+    "alternativeNames": [
+      "E202",
+      "E 202",
+      "INS-202",
+      "INS202",
+      "Sorbistat K",
+      "Potassium Salt of Sorbic Acid"
+    ],
+    "insNumber": "INS 202",
+    "insCode": "INS 202",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Gentle, well-studied preservative common in dairy, dips, and bakery."
+  },
+  {
+    "name": "Calcium Sorbate",
+    "alternativeNames": [
+      "E203",
+      "E 203",
+      "INS-203",
+      "INS203"
+    ],
+    "insNumber": "INS 203",
+    "insCode": "INS 203",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-toxicity mould inhibitor used in cheese and baked goods."
+  },
+  {
+    "name": "Benzoic Acid",
+    "alternativeNames": [
+      "E210",
+      "E 210",
+      "INS-210",
+      "INS210"
+    ],
+    "insNumber": "INS 210",
+    "insCode": "INS 210",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Acidic preservative; can irritate asthma-prone individuals. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Acidic preservative; can irritate asthma-prone individuals."
+  },
+  {
+    "name": "Sodium Benzoate",
+    "alternativeNames": [
+      "E211",
+      "E 211",
+      "INS-211",
+      "INS211",
+      "Benzoate of Soda",
+      "Permitted Class II Preservative (211)"
+    ],
+    "insNumber": "INS 211",
+    "insCode": "INS 211",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Common beverage preservative; avoid combining heavily with Vitamin C. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Common beverage preservative; avoid combining heavily with Vitamin C."
+  },
+  {
+    "name": "Potassium Benzoate",
+    "alternativeNames": [
+      "E212",
+      "E 212",
+      "INS-212",
+      "INS212"
+    ],
+    "insNumber": "INS 212",
+    "insCode": "INS 212",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Alternative benzoate salt for low-sodium acidic drinks. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Alternative benzoate salt for low-sodium acidic drinks."
+  },
+  {
+    "name": "Calcium Benzoate",
+    "alternativeNames": [
+      "E213",
+      "E 213",
+      "INS-213",
+      "INS213"
+    ],
+    "insNumber": "INS 213",
+    "insCode": "INS 213",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Preservative used in fruit juices and pickles within strict limits. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Preservative used in fruit juices and pickles within strict limits."
+  },
+  {
+    "name": "Ethyl Paraben",
+    "alternativeNames": [
+      "E214",
+      "E 214",
+      "INS-214",
+      "INS214"
+    ],
+    "insNumber": "INS 214",
+    "insCode": "INS 214",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Paraben preservative with endocrine-disruption concerns; avoid daily intake. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Paraben preservative with endocrine-disruption concerns; avoid daily intake."
+  },
+  {
+    "name": "Methyl Paraben",
+    "alternativeNames": [
+      "E218",
+      "E 218",
+      "INS-218",
+      "INS218"
+    ],
+    "insNumber": "INS 218",
+    "insCode": "INS 218",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic paraben ester tightly restricted in packaged foods. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic paraben ester tightly restricted in packaged foods."
+  },
+  {
+    "name": "Sulfur Dioxide",
+    "alternativeNames": [
+      "E220",
+      "E 220",
+      "INS-220",
+      "INS220",
+      "Sulphur Dioxide",
+      "SO2"
+    ],
+    "insNumber": "INS 220",
+    "insCode": "INS 220",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Strong allergen for asthmatics; common in dried fruits and wines. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Strong allergen for asthmatics; common in dried fruits and wines."
+  },
+  {
+    "name": "Sodium Sulfite",
+    "alternativeNames": [
+      "E221",
+      "E 221",
+      "INS-221",
+      "INS221"
+    ],
+    "insNumber": "INS 221",
+    "insCode": "INS 221",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Sulfiting agent requiring allergen declaration above 10 mg/kg. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sulfiting agent requiring allergen declaration above 10 mg/kg."
+  },
+  {
+    "name": "Sodium Hydrogen Sulfite",
+    "alternativeNames": [
+      "E222",
+      "E 222",
+      "INS-222",
+      "INS222"
+    ],
+    "insNumber": "INS 222",
+    "insCode": "INS 222",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Prevents browning; can trigger bronchospasm in sensitive individuals. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Prevents browning; can trigger bronchospasm in sensitive individuals."
+  },
+  {
+    "name": "Sodium Metabisulfite",
+    "alternativeNames": [
+      "E223",
+      "E 223",
+      "INS-223",
+      "INS223",
+      "Sodium Pyrosulfite",
+      "Sodium Metabisulphite"
+    ],
+    "insNumber": "INS 223",
+    "insCode": "INS 223",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Widely used in biscuits and dried potato; destroys Vitamin B1. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Widely used in biscuits and dried potato; destroys Vitamin B1."
+  },
+  {
+    "name": "Potassium Metabisulfite",
+    "alternativeNames": [
+      "E224",
+      "E 224",
+      "INS-224",
+      "INS224",
+      "Potassium Metabisulphite"
+    ],
+    "insNumber": "INS 224",
+    "insCode": "INS 224",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Sulfite preservative used in squashes and fruit pulps. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sulfite preservative used in squashes and fruit pulps."
+  },
+  {
+    "name": "Calcium Sulfite",
+    "alternativeNames": [
+      "E226",
+      "E 226",
+      "INS-226",
+      "INS226"
+    ],
+    "insNumber": "INS 226",
+    "insCode": "INS 226",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Firming and preserving sulfite agent; allergen risk. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Firming and preserving sulfite agent; allergen risk."
+  },
+  {
+    "name": "Nisin",
+    "alternativeNames": [
+      "E234",
+      "E 234",
+      "INS-234",
+      "INS234"
+    ],
+    "insNumber": "INS 234",
+    "insCode": "INS 234",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural polypeptide bacteriocin broken down easily by digestive enzymes."
+  },
+  {
+    "name": "Natamycin (Pimaricin)",
+    "alternativeNames": [
+      "E235",
+      "E 235",
+      "INS-235",
+      "INS235",
+      "Natamycin",
+      "Pimaricin"
+    ],
+    "insNumber": "INS 235",
+    "insCode": "INS 235",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Surface antifungal used on cheese rinds; not absorbed by the gut."
+  },
+  {
+    "name": "Hexamethylene Tetramine",
+    "alternativeNames": [
+      "E239",
+      "E 239",
+      "INS-239",
+      "INS239"
+    ],
+    "insNumber": "INS 239",
+    "insCode": "INS 239",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Releases formaldehyde under acidic conditions; strictly restricted. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Releases formaldehyde under acidic conditions; strictly restricted."
+  },
+  {
+    "name": "Dimethyl Dicarbonate",
+    "alternativeNames": [
+      "E242",
+      "E 242",
+      "INS-242",
+      "INS242"
+    ],
+    "insNumber": "INS 242",
+    "insCode": "INS 242",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Cold-sterilizing beverage agent that breaks down completely into trace methanol and CO2."
+  },
+  {
+    "name": "Potassium Nitrite",
+    "alternativeNames": [
+      "E249",
+      "E 249",
+      "INS-249",
+      "INS249"
+    ],
+    "insNumber": "INS 249",
+    "insCode": "INS 249",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Curing salt for processed meats; forms nitrosamines at high heat. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Curing salt for processed meats; forms nitrosamines at high heat."
+  },
+  {
+    "name": "Sodium Nitrite",
+    "alternativeNames": [
+      "E250",
+      "E 250",
+      "INS-250",
+      "INS250",
+      "Curing Salt",
+      "Pink Salt (Nitrite)"
+    ],
+    "insNumber": "INS 250",
+    "insCode": "INS 250",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Prevents botulism in cured meats but linked to colorectal risk with frequent consumption. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Prevents botulism in cured meats but linked to colorectal risk with frequent consumption."
+  },
+  {
+    "name": "Sodium Nitrate",
+    "alternativeNames": [
+      "E251",
+      "E 251",
+      "INS-251",
+      "INS251"
+    ],
+    "insNumber": "INS 251",
+    "insCode": "INS 251",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Converts to nitrite in cured meats; limit processed meat intake. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Converts to nitrite in cured meats; limit processed meat intake."
+  },
+  {
+    "name": "Potassium Nitrate",
+    "alternativeNames": [
+      "E252",
+      "E 252",
+      "INS-252",
+      "INS252"
+    ],
+    "insNumber": "INS 252",
+    "insCode": "INS 252",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "harmful",
+    "warnings": "Traditional meat-curing salt; avoid excessive intake. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Traditional meat-curing salt; avoid excessive intake."
+  },
+  {
+    "name": "Acetic Acid",
+    "alternativeNames": [
+      "E260",
+      "E 260",
+      "INS-260",
+      "INS260",
+      "Glacial Acetic Acid",
+      "Vinegar Acid"
+    ],
+    "insNumber": "INS 260",
+    "insCode": "INS 260",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Active organic acid of natural vinegar; safe acidulant and preservative."
+  },
+  {
+    "name": "Potassium Acetate",
+    "alternativeNames": [
+      "E261",
+      "E 261",
+      "INS-261",
+      "INS261"
+    ],
+    "insNumber": "INS 261",
+    "insCode": "INS 261",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Acidity buffer derived from acetic acid."
+  },
+  {
+    "name": "Sodium Diacetate",
+    "alternativeNames": [
+      "E262(ii)",
+      "E 262(ii)",
+      "E262",
+      "INS 262",
+      "INS-262(ii)",
+      "INS262(ii)"
+    ],
+    "insNumber": "INS 262(ii)",
+    "insCode": "INS 262(ii)",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Prevents rope spoilage in bread; adds mild vinegar tang."
+  },
+  {
+    "name": "Calcium Acetate",
+    "alternativeNames": [
+      "E263",
+      "E 263",
+      "INS-263",
+      "INS263"
+    ],
+    "insNumber": "INS 263",
+    "insCode": "INS 263",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Stabilizer and preservative safe under GMP."
+  },
+  {
+    "name": "Lactic Acid",
+    "alternativeNames": [
+      "E270",
+      "E 270",
+      "INS-270",
+      "INS270"
+    ],
+    "insNumber": "INS 270",
+    "insCode": "INS 270",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Naturally occurring fermentation acid used in dairy and pickles."
+  },
+  {
+    "name": "Propionic Acid",
+    "alternativeNames": [
+      "E280",
+      "E 280",
+      "INS-280",
+      "INS280"
+    ],
+    "insNumber": "INS 280",
+    "insCode": "INS 280",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Prevents mould in sliced bread; naturally produced in gut fermentation."
+  },
+  {
+    "name": "Sodium Propionate",
+    "alternativeNames": [
+      "E281",
+      "E 281",
+      "INS-281",
+      "INS281"
+    ],
+    "insNumber": "INS 281",
+    "insCode": "INS 281",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Bakery anti-mould salt safe at permitted FSSAI levels."
+  },
+  {
+    "name": "Calcium Propionate",
+    "alternativeNames": [
+      "E282",
+      "E 282",
+      "INS-282",
+      "INS282",
+      "Calcium Propanoate"
+    ],
+    "insNumber": "INS 282",
+    "insCode": "INS 282",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Standard bread preservative protecting against rope bacteria and mould."
+  },
+  {
+    "name": "Potassium Propionate",
+    "alternativeNames": [
+      "E283",
+      "E 283",
+      "INS-283",
+      "INS283"
+    ],
+    "insNumber": "INS 283",
+    "insCode": "INS 283",
+    "category": "Preservative",
+    "purpose": "Inhibits spoilage from bacteria, yeast, or mould to extend shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-sodium bakery mould inhibitor."
+  },
+  {
+    "name": "Carbon Dioxide",
+    "alternativeNames": [
+      "E290",
+      "E 290",
+      "INS-290",
+      "INS290"
+    ],
+    "insNumber": "INS 290",
+    "insCode": "INS 290",
+    "category": "Packaging Gas",
+    "purpose": "Displaces oxygen inside sealed packs to keep snacks crisp and fresh.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural carbonation and modified-atmosphere packaging gas."
+  },
+  {
+    "name": "Malic Acid",
+    "alternativeNames": [
+      "E296",
+      "E 296",
+      "INS-296",
+      "INS296",
+      "DL-Malic Acid",
+      "Apple Acid"
+    ],
+    "insNumber": "INS 296",
+    "insCode": "INS 296",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural fruit acid abundant in apples; gives crisp tartness."
+  },
+  {
+    "name": "Fumaric Acid",
+    "alternativeNames": [
+      "E297",
+      "E 297",
+      "INS-297",
+      "INS297"
+    ],
+    "insNumber": "INS 297",
+    "insCode": "INS 297",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Slow-dissolving organic acid used in dry dessert and drink mixes."
+  },
+  {
+    "name": "Ascorbic Acid (Vitamin C)",
+    "alternativeNames": [
+      "E300",
+      "E 300",
+      "INS-300",
+      "INS300",
+      "Ascorbic Acid",
+      "Vitamin C",
+      "L-Ascorbic Acid"
+    ],
+    "insNumber": "INS 300",
+    "insCode": "INS 300",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Essential Vitamin C; prevents oxidation and improves flour dough strength."
+  },
+  {
+    "name": "Sodium Ascorbate",
+    "alternativeNames": [
+      "E301",
+      "E 301",
+      "INS-301",
+      "INS301"
+    ],
+    "insNumber": "INS 301",
+    "insCode": "INS 301",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Buffered Vitamin C salt used in cured products and beverages."
+  },
+  {
+    "name": "Calcium Ascorbate",
+    "alternativeNames": [
+      "E302",
+      "E 302",
+      "INS-302",
+      "INS302"
+    ],
+    "insNumber": "INS 302",
+    "insCode": "INS 302",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Non-acidic Vitamin C antioxidant safe for daily intake."
+  },
+  {
+    "name": "Ascorbyl Palmitate",
+    "alternativeNames": [
+      "E304",
+      "E 304",
+      "INS-304",
+      "INS304"
+    ],
+    "insNumber": "INS 304",
+    "insCode": "INS 304",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Fat-soluble Vitamin C ester protecting cooking oils from rancidity."
+  },
+  {
+    "name": "Mixed Tocopherols",
+    "alternativeNames": [
+      "E306",
+      "E 306",
+      "INS-306",
+      "INS306",
+      "Vitamin E",
+      "Mixed Natural Tocopherols"
+    ],
+    "insNumber": "INS 306",
+    "insCode": "INS 306",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural Vitamin E concentrate preventing oil oxidation."
+  },
+  {
+    "name": "Alpha-Tocopherol",
+    "alternativeNames": [
+      "E307",
+      "E 307",
+      "INS-307",
+      "INS307"
+    ],
+    "insNumber": "INS 307",
+    "insCode": "INS 307",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Vitamin E antioxidant common in infant formulas and oils."
+  },
+  {
+    "name": "Gamma-Tocopherol",
+    "alternativeNames": [
+      "E308",
+      "E 308",
+      "INS-308",
+      "INS308"
+    ],
+    "insNumber": "INS 308",
+    "insCode": "INS 308",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic Vitamin E isomer safe at GMP levels."
+  },
+  {
+    "name": "Propyl Gallate",
+    "alternativeNames": [
+      "E310",
+      "E 310",
+      "INS-310",
+      "INS310"
+    ],
+    "insNumber": "INS 310",
+    "insCode": "INS 310",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic antioxidant for fats; may trigger mild sensitivity in asthmatics. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic antioxidant for fats; may trigger mild sensitivity in asthmatics."
+  },
+  {
+    "name": "Tertiary Butylhydroquinone (TBHQ)",
+    "alternativeNames": [
+      "E319",
+      "E 319",
+      "INS-319",
+      "INS319",
+      "Tertiary Butylhydroquinone",
+      "TBHQ",
+      "Tert-Butylhydroquinone"
+    ],
+    "insNumber": "INS 319",
+    "insCode": "INS 319",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "harmful",
+    "warnings": "Petroleum-derived oil antioxidant; frequent high exposure linked to cellular stress. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Petroleum-derived oil antioxidant; frequent high exposure linked to cellular stress."
+  },
+  {
+    "name": "Butylated Hydroxyanisole (BHA)",
+    "alternativeNames": [
+      "E320",
+      "E 320",
+      "INS-320",
+      "INS320",
+      "Butylated Hydroxyanisole",
+      "BHA"
+    ],
+    "insNumber": "INS 320",
+    "insCode": "INS 320",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic fat preservative; classified as a possible human carcinogen at high doses. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic fat preservative; classified as a possible human carcinogen at high doses."
+  },
+  {
+    "name": "Butylated Hydroxytoluene (BHT)",
+    "alternativeNames": [
+      "E321",
+      "E 321",
+      "INS-321",
+      "INS321",
+      "Butylated Hydroxytoluene",
+      "BHT"
+    ],
+    "insNumber": "INS 321",
+    "insCode": "INS 321",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "harmful",
+    "warnings": "Synthetic antioxidant in fried snacks and cereals; prefer tocopherol alternatives. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic antioxidant in fried snacks and cereals; prefer tocopherol alternatives."
+  },
+  {
+    "name": "Lecithins",
+    "alternativeNames": [
+      "E322",
+      "E 322",
+      "INS-322",
+      "INS322",
+      "Soy Lecithin",
+      "Soya Lecithin",
+      "Sunflower Lecithin",
+      "Emulsifier 322",
+      "E322(i)"
+    ],
+    "insNumber": "INS 322",
+    "insCode": "INS 322",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "safe",
+    "warnings": "Natural phospholipid emulsifier from soy or sunflower; check soy allergen if sensitive.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural phospholipid emulsifier from soy or sunflower; check soy allergen if sensitive."
+  },
+  {
+    "name": "Sodium Lactate",
+    "alternativeNames": [
+      "E325",
+      "E 325",
+      "INS-325",
+      "INS325"
+    ],
+    "insNumber": "INS 325",
+    "insCode": "INS 325",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Moisture-retaining lactate salt safe for general consumption."
+  },
+  {
+    "name": "Potassium Lactate",
+    "alternativeNames": [
+      "E326",
+      "E 326",
+      "INS-326",
+      "INS326"
+    ],
+    "insNumber": "INS 326",
+    "insCode": "INS 326",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-sodium humectant and acidity buffer."
+  },
+  {
+    "name": "Calcium Lactate",
+    "alternativeNames": [
+      "E327",
+      "E 327",
+      "INS-327",
+      "INS327"
+    ],
+    "insNumber": "INS 327",
+    "insCode": "INS 327",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Firming agent and calcium source in fruit products."
+  },
+  {
+    "name": "Citric Acid",
+    "alternativeNames": [
+      "E330",
+      "E 330",
+      "INS-330",
+      "INS330",
+      "Sour Salt",
+      "Anhydrous Citric Acid",
+      "Acidulant 330"
+    ],
+    "insNumber": "INS 330",
+    "insCode": "INS 330",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural citrus organic acid; universally safe food acidulant."
+  },
+  {
+    "name": "Monosodium Citrate",
+    "alternativeNames": [
+      "E331(i)",
+      "E 331(i)",
+      "E331",
+      "INS 331",
+      "INS-331(i)",
+      "INS331(i)"
+    ],
+    "insNumber": "INS 331(i)",
+    "insCode": "INS 331(i)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Buffering citrate salt used in beverages and jams."
+  },
+  {
+    "name": "Trisodium Citrate",
+    "alternativeNames": [
+      "E331(iii)",
+      "E 331(iii)",
+      "E331",
+      "INS 331",
+      "INS-331(iii)",
+      "INS331(iii)",
+      "Sodium Citrate"
+    ],
+    "insNumber": "INS 331(iii)",
+    "insCode": "INS 331(iii)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Smooth-melting cheese emulsifier and beverage buffer."
+  },
+  {
+    "name": "Potassium Citrate",
+    "alternativeNames": [
+      "E332",
+      "E 332",
+      "INS-332",
+      "INS332"
+    ],
+    "insNumber": "INS 332",
+    "insCode": "INS 332",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Potassium buffer safe under FSSAI GMP."
+  },
+  {
+    "name": "Calcium Citrate",
+    "alternativeNames": [
+      "E333",
+      "E 333",
+      "INS-333",
+      "INS333"
+    ],
+    "insNumber": "INS 333",
+    "insCode": "INS 333",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Firming agent and bioavailable calcium fortificant."
+  },
+  {
+    "name": "Tartaric Acid",
+    "alternativeNames": [
+      "E334",
+      "E 334",
+      "INS-334",
+      "INS334"
+    ],
+    "insNumber": "INS 334",
+    "insCode": "INS 334",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural grape acid used in baking powders and candies."
+  },
+  {
+    "name": "Monosodium Tartrate",
+    "alternativeNames": [
+      "E335(i)",
+      "E 335(i)",
+      "E335",
+      "INS 335",
+      "INS-335(i)",
+      "INS335(i)"
+    ],
+    "insNumber": "INS 335(i)",
+    "insCode": "INS 335(i)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Acid salt buffer derived from grape tartaric acid."
+  },
+  {
+    "name": "Potassium Bitartrate (Cream of Tartar)",
+    "alternativeNames": [
+      "E336(i)",
+      "E 336(i)",
+      "E336",
+      "INS 336",
+      "INS-336(i)",
+      "INS336(i)",
+      "Potassium Bitartrate",
+      "Cream of Tartar"
+    ],
+    "insNumber": "INS 336(i)",
+    "insCode": "INS 336(i)",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Classic baking stabilizer for meringues and leavening."
+  },
+  {
+    "name": "Sodium Potassium Tartrate",
+    "alternativeNames": [
+      "E337",
+      "E 337",
+      "INS-337",
+      "INS337"
+    ],
+    "insNumber": "INS 337",
+    "insCode": "INS 337",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Rochelle salt used as cheese emulsifying stabilizer."
+  },
+  {
+    "name": "Phosphoric Acid",
+    "alternativeNames": [
+      "E338",
+      "E 338",
+      "INS-338",
+      "INS338",
+      "Orthophosphoric Acid"
+    ],
+    "insNumber": "INS 338",
+    "insCode": "INS 338",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "caution",
+    "warnings": "Used in cola drinks; excessive intake can reduce calcium absorption. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Used in cola drinks; excessive intake can reduce calcium absorption."
+  },
+  {
+    "name": "Monosodium Phosphate",
+    "alternativeNames": [
+      "E339(i)",
+      "E 339(i)",
+      "E339",
+      "INS 339",
+      "INS-339(i)",
+      "INS339(i)"
+    ],
+    "insNumber": "INS 339(i)",
+    "insCode": "INS 339(i)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "caution",
+    "warnings": "Phosphate salt; moderate intake recommended for kidney health. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Phosphate salt; moderate intake recommended for kidney health."
+  },
+  {
+    "name": "Disodium Phosphate",
+    "alternativeNames": [
+      "E339(ii)",
+      "E 339(ii)",
+      "E339",
+      "INS 339",
+      "INS-339(ii)",
+      "INS339(ii)"
+    ],
+    "insNumber": "INS 339(ii)",
+    "insCode": "INS 339(ii)",
+    "category": "Emulsifying Salt",
+    "purpose": "Disperses milk proteins evenly for smooth melt in processed cheese and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Common in processed cheese and instant noodles; adds inorganic phosphorus. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Common in processed cheese and instant noodles; adds inorganic phosphorus."
+  },
+  {
+    "name": "Trisodium Phosphate",
+    "alternativeNames": [
+      "E339(iii)",
+      "E 339(iii)",
+      "E339",
+      "INS 339",
+      "INS-339(iii)",
+      "INS339(iii)"
+    ],
+    "insNumber": "INS 339(iii)",
+    "insCode": "INS 339(iii)",
+    "category": "Emulsifying Salt",
+    "purpose": "Disperses milk proteins evenly for smooth melt in processed cheese and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Alkaline phosphate buffer in cereals and dairy. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Alkaline phosphate buffer in cereals and dairy."
+  },
+  {
+    "name": "Potassium Phosphates",
+    "alternativeNames": [
+      "E340",
+      "E 340",
+      "INS-340",
+      "INS340"
+    ],
+    "insNumber": "INS 340",
+    "insCode": "INS 340",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Stabilizer in non-dairy creamers; watch total phosphate load. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Stabilizer in non-dairy creamers; watch total phosphate load."
+  },
+  {
+    "name": "Monocalcium Phosphate",
+    "alternativeNames": [
+      "E341(i)",
+      "E 341(i)",
+      "E341",
+      "INS 341",
+      "INS-341(i)",
+      "INS341(i)"
+    ],
+    "insNumber": "INS 341(i)",
+    "insCode": "INS 341(i)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Fast-acting baking powder mineral salt."
+  },
+  {
+    "name": "Tricalcium Phosphate",
+    "alternativeNames": [
+      "E341(iii)",
+      "E 341(iii)",
+      "E341",
+      "INS 341",
+      "INS-341(iii)",
+      "INS341(iii)"
+    ],
+    "insNumber": "INS 341(iii)",
+    "insCode": "INS 341(iii)",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Keeps powdered mixes free-flowing and adds calcium."
+  },
+  {
+    "name": "Sodium Malate",
+    "alternativeNames": [
+      "E350",
+      "E 350",
+      "INS-350",
+      "INS350"
+    ],
+    "insNumber": "INS 350",
+    "insCode": "INS 350",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Gentle acidity regulator derived from malic acid."
+  },
+  {
+    "name": "Sodium Adipate",
+    "alternativeNames": [
+      "E356",
+      "E 356",
+      "INS-356",
+      "INS356"
+    ],
+    "insNumber": "INS 356",
+    "insCode": "INS 356",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Gelling buffer used in fruit desserts."
+  },
+  {
+    "name": "Succinic Acid",
+    "alternativeNames": [
+      "E363",
+      "E 363",
+      "INS-363",
+      "INS363"
+    ],
+    "insNumber": "INS 363",
+    "insCode": "INS 363",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural fermentation acid providing umami tartness."
+  },
+  {
+    "name": "Calcium Disodium EDTA",
+    "alternativeNames": [
+      "E385",
+      "E 385",
+      "INS-385",
+      "INS385"
+    ],
+    "insNumber": "INS 385",
+    "insCode": "INS 385",
+    "category": "Antioxidant",
+    "purpose": "Delays rancidity in fats and prevents colour or flavour oxidation.",
+    "safetyLevel": "caution",
+    "warnings": "Chelating preservative keeping sauces fresh; strictly capped by FSSAI. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Chelating preservative keeping sauces fresh; strictly capped by FSSAI."
+  },
+  {
+    "name": "Alginic Acid",
+    "alternativeNames": [
+      "E400",
+      "E 400",
+      "INS-400",
+      "INS400"
+    ],
+    "insNumber": "INS 400",
+    "insCode": "INS 400",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural brown seaweed dietary fibre thickener."
+  },
+  {
+    "name": "Sodium Alginate",
+    "alternativeNames": [
+      "E401",
+      "E 401",
+      "INS-401",
+      "INS401"
+    ],
+    "insNumber": "INS 401",
+    "insCode": "INS 401",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Seaweed gel former used in ice creams and dressings."
+  },
+  {
+    "name": "Potassium Alginate",
+    "alternativeNames": [
+      "E402",
+      "E 402",
+      "INS-402",
+      "INS402"
+    ],
+    "insNumber": "INS 402",
+    "insCode": "INS 402",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-sodium seaweed thickener safe for daily intake."
+  },
+  {
+    "name": "Calcium Alginate",
+    "alternativeNames": [
+      "E404",
+      "E 404",
+      "INS-404",
+      "INS404"
+    ],
+    "insNumber": "INS 404",
+    "insCode": "INS 404",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Insoluble seaweed gel stabilizer."
+  },
+  {
+    "name": "Propylene Glycol Alginate",
+    "alternativeNames": [
+      "E405",
+      "E 405",
+      "INS-405",
+      "INS405"
+    ],
+    "insNumber": "INS 405",
+    "insCode": "INS 405",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Acid-stable seaweed thickener for salad dressings."
+  },
+  {
+    "name": "Agar",
+    "alternativeNames": [
+      "E406",
+      "E 406",
+      "INS-406",
+      "INS406"
+    ],
+    "insNumber": "INS 406",
+    "insCode": "INS 406",
+    "category": "Gelling Agent",
+    "purpose": "Forms a smooth gel matrix in jams, desserts, and plant-based dairy.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Vegetarian red-seaweed gelatin alternative rich in soluble fibre."
+  },
+  {
+    "name": "Carrageenan",
+    "alternativeNames": [
+      "E407",
+      "E 407",
+      "INS-407",
+      "INS407",
+      "Irish Moss Extract",
+      "Carrageen"
+    ],
+    "insNumber": "INS 407",
+    "insCode": "INS 407",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Seaweed thickener in dairy; may irritate sensitive digestive tracts. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Seaweed thickener in dairy; may irritate sensitive digestive tracts."
+  },
+  {
+    "name": "Processed Eucheuma Seaweed",
+    "alternativeNames": [
+      "E407a",
+      "E 407a",
+      "INS-407a",
+      "INS407a"
+    ],
+    "insNumber": "INS 407a",
+    "insCode": "INS 407a",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Semi-refined carrageenan; watch if prone to gut inflammation. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Semi-refined carrageenan; watch if prone to gut inflammation."
+  },
+  {
+    "name": "Locust Bean Gum (Carob Gum)",
+    "alternativeNames": [
+      "E410",
+      "E 410",
+      "INS-410",
+      "INS410",
+      "Locust Bean Gum",
+      "Carob Gum"
+    ],
+    "insNumber": "INS 410",
+    "insCode": "INS 410",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural seed fibre thickener used in ice creams and sauces."
+  },
+  {
+    "name": "Guar Gum",
+    "alternativeNames": [
+      "E412",
+      "E 412",
+      "INS-412",
+      "INS412",
+      "Gwar Gum",
+      "Cluster Bean Gum"
+    ],
+    "insNumber": "INS 412",
+    "insCode": "INS 412",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Indian cluster-bean soluble fibre; supports satiety and texture."
+  },
+  {
+    "name": "Tragacanth Gum",
+    "alternativeNames": [
+      "E413",
+      "E 413",
+      "INS-413",
+      "INS413"
+    ],
+    "insNumber": "INS 413",
+    "insCode": "INS 413",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural plant exudate thickener for icings and sauces."
+  },
+  {
+    "name": "Gum Arabic (Acacia Gum)",
+    "alternativeNames": [
+      "E414",
+      "E 414",
+      "INS-414",
+      "INS414",
+      "Gum Arabic",
+      "Acacia Gum",
+      "Gond"
+    ],
+    "insNumber": "INS 414",
+    "insCode": "INS 414",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Prebiotic tree sap fibre stabilizing beverages and coatings."
+  },
+  {
+    "name": "Xanthan Gum",
+    "alternativeNames": [
+      "E415",
+      "E 415",
+      "INS-415",
+      "INS415",
+      "Xanthan"
+    ],
+    "insNumber": "INS 415",
+    "insCode": "INS 415",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Fermented natural polysaccharide widely used in gluten-free baking."
+  },
+  {
+    "name": "Karaya Gum",
+    "alternativeNames": [
+      "E416",
+      "E 416",
+      "INS-416",
+      "INS416"
+    ],
+    "insNumber": "INS 416",
+    "insCode": "INS 416",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural Sterculia tree gum stabilizer."
+  },
+  {
+    "name": "Tara Gum",
+    "alternativeNames": [
+      "E417",
+      "E 417",
+      "INS-417",
+      "INS417"
+    ],
+    "insNumber": "INS 417",
+    "insCode": "INS 417",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural Peruvian pod fibre thickener."
+  },
+  {
+    "name": "Gellan Gum",
+    "alternativeNames": [
+      "E418",
+      "E 418",
+      "INS-418",
+      "INS418"
+    ],
+    "insNumber": "INS 418",
+    "insCode": "INS 418",
+    "category": "Gelling Agent",
+    "purpose": "Forms a smooth gel matrix in jams, desserts, and plant-based dairy.",
+    "safetyLevel": "safe",
+    "warnings": "Plant-milk suspension agent keeping cocoa and calcium evenly mixed.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Plant-milk suspension agent keeping cocoa and calcium evenly mixed."
+  },
+  {
+    "name": "Sorbitol",
+    "alternativeNames": [
+      "E420(i)",
+      "E 420(i)",
+      "E420",
+      "INS 420",
+      "INS-420(i)",
+      "INS420(i)"
+    ],
+    "insNumber": "INS 420(i)",
+    "insCode": "INS 420(i)",
+    "category": "Humectant",
+    "purpose": "Retains moisture so baked goods, bars, and confections stay soft.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sugar alcohol sweetener; excess above 20 g/day may cause bloating."
+  },
+  {
+    "name": "Mannitol",
+    "alternativeNames": [
+      "E421",
+      "E 421",
+      "INS-421",
+      "INS421"
+    ],
+    "insNumber": "INS 421",
+    "insCode": "INS 421",
+    "category": "Humectant",
+    "purpose": "Retains moisture so baked goods, bars, and confections stay soft.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-calorie sugar alcohol; large servings can have laxative effect."
+  },
+  {
+    "name": "Glycerol (Glycerin)",
+    "alternativeNames": [
+      "E422",
+      "E 422",
+      "INS-422",
+      "INS422",
+      "Glycerol",
+      "Glycerin",
+      "Vegetable Glycerin",
+      "Glycerine"
+    ],
+    "insNumber": "INS 422",
+    "insCode": "INS 422",
+    "category": "Humectant",
+    "purpose": "Retains moisture so baked goods, bars, and confections stay soft.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Keeps energy bars moist; verify plant source if vegan."
+  },
+  {
+    "name": "Konjac Gum",
+    "alternativeNames": [
+      "E425",
+      "E 425",
+      "INS-425",
+      "INS425"
+    ],
+    "insNumber": "INS 425",
+    "insCode": "INS 425",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "High-fibre root thickener from konjac tuber."
+  },
+  {
+    "name": "Soybean Hemicellulose",
+    "alternativeNames": [
+      "E426",
+      "E 426",
+      "INS-426",
+      "INS426"
+    ],
+    "insNumber": "INS 426",
+    "insCode": "INS 426",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "Soy-derived soluble fibre; note soy allergen declaration.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Soy-derived soluble fibre; note soy allergen declaration."
+  },
+  {
+    "name": "Polysorbate 60",
+    "alternativeNames": [
+      "E435",
+      "E 435",
+      "INS-435",
+      "INS435",
+      "Tween 60"
+    ],
+    "insNumber": "INS 435",
+    "insCode": "INS 435",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic emulsifier used in whipped toppings; moderate processed intake. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic emulsifier used in whipped toppings; moderate processed intake."
+  },
+  {
+    "name": "Polysorbate 80",
+    "alternativeNames": [
+      "E433",
+      "E 433",
+      "INS-433",
+      "INS433",
+      "Tween 80",
+      "Polyoxyethylene Sorbitan Monooleate"
+    ],
+    "insNumber": "INS 433",
+    "insCode": "INS 433",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "caution",
+    "warnings": "Synthetic surfactant emulsifier; emerging gut-microbiome sensitivity notes. Moderate intake is advised for sensitive consumers.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic surfactant emulsifier; emerging gut-microbiome sensitivity notes."
+  },
+  {
+    "name": "Pectin",
+    "alternativeNames": [
+      "E440",
+      "E 440",
+      "INS-440",
+      "INS440",
+      "Fruit Pectin",
+      "Apple Pectin"
+    ],
+    "insNumber": "INS 440",
+    "insCode": "INS 440",
+    "category": "Gelling Agent",
+    "purpose": "Forms a smooth gel matrix in jams, desserts, and plant-based dairy.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural apple and citrus fruit fibre used to set jams and jellies."
+  },
+  {
+    "name": "Ammonium Phosphatides",
+    "alternativeNames": [
+      "E442",
+      "E 442",
+      "INS-442",
+      "INS442"
+    ],
+    "insNumber": "INS 442",
+    "insCode": "INS 442",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "safe",
+    "warnings": "Synthetic cocoa butter emulsifier replacing soy lecithin in chocolate.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synthetic cocoa butter emulsifier replacing soy lecithin in chocolate."
+  },
+  {
+    "name": "Sucrose Acetate Isobutyrate",
+    "alternativeNames": [
+      "E444",
+      "E 444",
+      "INS-444",
+      "INS444"
+    ],
+    "insNumber": "INS 444",
+    "insCode": "INS 444",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Clouding stabilizer in citrus soft drinks; regulated by FSSAI. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Clouding stabilizer in citrus soft drinks; regulated by FSSAI."
+  },
+  {
+    "name": "Glycerol Esters of Wood Rosin",
+    "alternativeNames": [
+      "E445",
+      "E 445",
+      "INS-445",
+      "INS445"
+    ],
+    "insNumber": "INS 445",
+    "insCode": "INS 445",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Beverage weighting agent; strictly capped in soft drinks. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Beverage weighting agent; strictly capped in soft drinks."
+  },
+  {
+    "name": "Disodium Diphosphate",
+    "alternativeNames": [
+      "E450(i)",
+      "E 450(i)",
+      "E450",
+      "INS 450",
+      "INS-450(i)",
+      "INS450(i)"
+    ],
+    "insNumber": "INS 450(i)",
+    "insCode": "INS 450(i)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "caution",
+    "warnings": "Leavening phosphate in baked goods; adds to dietary phosphate. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Leavening phosphate in baked goods; adds to dietary phosphate."
+  },
+  {
+    "name": "Tetrasodium Diphosphate",
+    "alternativeNames": [
+      "E450(iii)",
+      "E 450(iii)",
+      "E450",
+      "INS 450",
+      "INS-450(iii)",
+      "INS450(iii)"
+    ],
+    "insNumber": "INS 450(iii)",
+    "insCode": "INS 450(iii)",
+    "category": "Emulsifying Salt",
+    "purpose": "Disperses milk proteins evenly for smooth melt in processed cheese and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Texture stabilizer in instant puddings and noodles. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Texture stabilizer in instant puddings and noodles."
+  },
+  {
+    "name": "Pentasodium Triphosphate",
+    "alternativeNames": [
+      "E451(i)",
+      "E 451(i)",
+      "E451",
+      "INS 451",
+      "INS-451(i)",
+      "INS451(i)"
+    ],
+    "insNumber": "INS 451(i)",
+    "insCode": "INS 451(i)",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "Moisture-binding phosphate salt. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Moisture-binding phosphate salt."
+  },
+  {
+    "name": "Sodium Polyphosphate",
+    "alternativeNames": [
+      "E452(i)",
+      "E 452(i)",
+      "E452",
+      "INS 452",
+      "INS-452(i)",
+      "INS452(i)"
+    ],
+    "insNumber": "INS 452(i)",
+    "insCode": "INS 452(i)",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "caution",
+    "warnings": "High-polymer phosphate stabilizer common in processed meats and noodles. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "High-polymer phosphate stabilizer common in processed meats and noodles."
+  },
+  {
+    "name": "Microcrystalline Cellulose",
+    "alternativeNames": [
+      "E460(i)",
+      "E 460(i)",
+      "E460",
+      "INS 460",
+      "INS-460(i)",
+      "INS460(i)",
+      "MCC",
+      "Cellulose Gel"
+    ],
+    "insNumber": "INS 460(i)",
+    "insCode": "INS 460(i)",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Purified insoluble plant wood-pulp fibre preventing clumping in grated cheese."
+  },
+  {
+    "name": "Powdered Cellulose",
+    "alternativeNames": [
+      "E460(ii)",
+      "E 460(ii)",
+      "E460",
+      "INS 460",
+      "INS-460(ii)",
+      "INS460(ii)"
+    ],
+    "insNumber": "INS 460(ii)",
+    "insCode": "INS 460(ii)",
+    "category": "Bulking Agent",
+    "purpose": "Adds low-calorie solid volume and texture to sugar-reduced recipes.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Inert plant cellulose dietary fibre."
+  },
+  {
+    "name": "Methyl Cellulose",
+    "alternativeNames": [
+      "E461",
+      "E 461",
+      "INS-461",
+      "INS461"
+    ],
+    "insNumber": "INS 461",
+    "insCode": "INS 461",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Plant-derived thermo-gelling thickener in vegan patties."
+  },
+  {
+    "name": "Hydroxypropyl Cellulose",
+    "alternativeNames": [
+      "E463",
+      "E 463",
+      "INS-463",
+      "INS463"
+    ],
+    "insNumber": "INS 463",
+    "insCode": "INS 463",
+    "category": "Stabilizer",
+    "purpose": "Maintains uniform texture, suspension, and structure over shelf life.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Modified plant cellulose safe for glazing and emulsions."
+  },
+  {
+    "name": "Hydroxypropyl Methyl Cellulose",
+    "alternativeNames": [
+      "E464",
+      "E 464",
+      "INS-464",
+      "INS464"
+    ],
+    "insNumber": "INS 464",
+    "insCode": "INS 464",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Vegetarian capsule and gluten-free bread binder."
+  },
+  {
+    "name": "Carboxymethyl Cellulose (CMC)",
+    "alternativeNames": [
+      "E466",
+      "E 466",
+      "INS-466",
+      "INS466",
+      "Carboxymethyl Cellulose",
+      "CMC",
+      "Cellulose Gum",
+      "Sodium Carboxymethyl Cellulose"
+    ],
+    "insNumber": "INS 466",
+    "insCode": "INS 466",
+    "category": "Thickener",
+    "purpose": "Increases viscosity, creaminess, and mouthfeel in liquids and sauces.",
+    "safetyLevel": "caution",
+    "warnings": "Common cellulose gum in ice cream and sauces; high intake may affect gut mucus. Moderate intake is advised for sensitive consumers.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Common cellulose gum in ice cream and sauces; high intake may affect gut mucus."
+  },
+  {
+    "name": "Sodium Stearoyl-2-Lactylate",
+    "alternativeNames": [
+      "E481(i)",
+      "E 481(i)",
+      "E481",
+      "INS 481",
+      "INS-481(i)",
+      "INS481(i)",
+      "SSL",
+      "Sodium Stearoyl Lactylate"
+    ],
+    "insNumber": "INS 481(i)",
+    "insCode": "INS 481(i)",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Bread dough strengthener extending softness."
+  },
+  {
+    "name": "Calcium Stearoyl-2-Lactylate",
+    "alternativeNames": [
+      "E482(i)",
+      "E 482(i)",
+      "E482",
+      "INS 482",
+      "INS-482(i)",
+      "INS482(i)"
+    ],
+    "insNumber": "INS 482(i)",
+    "insCode": "INS 482(i)",
+    "category": "Emulsifier",
+    "purpose": "Keeps oil and water phases blended smoothly without separation.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Conditioner used in packaged buns and pastries."
+  },
+  {
+    "name": "Sodium Carbonate",
+    "alternativeNames": [
+      "E500(i)",
+      "E 500(i)",
+      "E500",
+      "INS 500",
+      "INS-500(i)",
+      "INS500(i)",
+      "Soda Ash"
+    ],
+    "insNumber": "INS 500(i)",
+    "insCode": "INS 500(i)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Washing soda food grade; gives noodles springy alkaline bite."
+  },
+  {
+    "name": "Sodium Hydrogen Carbonate (Baking Soda)",
+    "alternativeNames": [
+      "E500(ii)",
+      "E 500(ii)",
+      "E500",
+      "INS 500",
+      "INS-500(ii)",
+      "INS500(ii)",
+      "Sodium Hydrogen Carbonate",
+      "Baking Soda",
+      "Bicarbonate of Soda",
+      "Meetha Soda",
+      "Sodium Bicarbonate"
+    ],
+    "insNumber": "INS 500(ii)",
+    "insCode": "INS 500(ii)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Everyday baking soda; safe leavening and acidity neutralizer."
+  },
+  {
+    "name": "Potassium Carbonate",
+    "alternativeNames": [
+      "E501(i)",
+      "E 501(i)",
+      "E501",
+      "INS 501",
+      "INS-501(i)",
+      "INS501(i)"
+    ],
+    "insNumber": "INS 501(i)",
+    "insCode": "INS 501(i)",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Alkaline salt used in cocoa dutching and noodles."
+  },
+  {
+    "name": "Potassium Bicarbonate",
+    "alternativeNames": [
+      "E501(ii)",
+      "E 501(ii)",
+      "E501",
+      "INS 501",
+      "INS-501(ii)",
+      "INS501(ii)"
+    ],
+    "insNumber": "INS 501(ii)",
+    "insCode": "INS 501(ii)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sodium-free leavening alternative to baking soda."
+  },
+  {
+    "name": "Ammonium Carbonate",
+    "alternativeNames": [
+      "E503(i)",
+      "E 503(i)",
+      "E503",
+      "INS 503",
+      "INS-503(i)",
+      "INS503(i)"
+    ],
+    "insNumber": "INS 503(i)",
+    "insCode": "INS 503(i)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Traditional crisp-biscuit leavening agent; evaporates during baking."
+  },
+  {
+    "name": "Ammonium Bicarbonate",
+    "alternativeNames": [
+      "E503(ii)",
+      "E 503(ii)",
+      "E503",
+      "INS 503",
+      "INS-503(ii)",
+      "INS503(ii)",
+      "Ammonium Hydrogen Carbonate",
+      "Hartshorn"
+    ],
+    "insNumber": "INS 503(ii)",
+    "insCode": "INS 503(ii)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Used in thin crackers and cookies; leaves zero residue after baking."
+  },
+  {
+    "name": "Magnesium Carbonate",
+    "alternativeNames": [
+      "E504(i)",
+      "E 504(i)",
+      "E504",
+      "INS 504",
+      "INS-504(i)",
+      "INS504(i)"
+    ],
+    "insNumber": "INS 504(i)",
+    "insCode": "INS 504(i)",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Keeps table salt and spice powders dry."
+  },
+  {
+    "name": "Hydrochloric Acid",
+    "alternativeNames": [
+      "E507",
+      "E 507",
+      "INS-507",
+      "INS507"
+    ],
+    "insNumber": "INS 507",
+    "insCode": "INS 507",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Processing aid fully neutralized during food manufacturing."
+  },
+  {
+    "name": "Potassium Chloride",
+    "alternativeNames": [
+      "E508",
+      "E 508",
+      "INS-508",
+      "INS508"
+    ],
+    "insNumber": "INS 508",
+    "insCode": "INS 508",
+    "category": "Gelling Agent",
+    "purpose": "Forms a smooth gel matrix in jams, desserts, and plant-based dairy.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-sodium salt replacer; check with doctor if on potassium-restricted diet."
+  },
+  {
+    "name": "Calcium Chloride",
+    "alternativeNames": [
+      "E509",
+      "E 509",
+      "INS-509",
+      "INS509"
+    ],
+    "insNumber": "INS 509",
+    "insCode": "INS 509",
+    "category": "Firming Agent",
+    "purpose": "Strengthens plant tissue or protein curds to keep canned foods and paneer firm.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Keeps canned vegetables crisp and aids tofu/paneer curdling."
+  },
+  {
+    "name": "Ammonium Chloride",
+    "alternativeNames": [
+      "E510",
+      "E 510",
+      "INS-510",
+      "INS510"
+    ],
+    "insNumber": "INS 510",
+    "insCode": "INS 510",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Yeast nutrient in commercial bread baking."
+  },
+  {
+    "name": "Magnesium Chloride",
+    "alternativeNames": [
+      "E511",
+      "E 511",
+      "INS-511",
+      "INS511"
+    ],
+    "insNumber": "INS 511",
+    "insCode": "INS 511",
+    "category": "Firming Agent",
+    "purpose": "Strengthens plant tissue or protein curds to keep canned foods and paneer firm.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Nigari coagulant used in traditional tofu preparation."
+  },
+  {
+    "name": "Calcium Sulfate",
+    "alternativeNames": [
+      "E516",
+      "E 516",
+      "INS-516",
+      "INS516"
+    ],
+    "insNumber": "INS 516",
+    "insCode": "INS 516",
+    "category": "Firming Agent",
+    "purpose": "Strengthens plant tissue or protein curds to keep canned foods and paneer firm.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural gypsum tofu coagulant and bread mineral source."
+  },
+  {
+    "name": "Sodium Aluminum Phosphate",
+    "alternativeNames": [
+      "E541(i)",
+      "E 541(i)",
+      "E541",
+      "INS 541",
+      "INS-541(i)",
+      "INS541(i)"
+    ],
+    "insNumber": "INS 541(i)",
+    "insCode": "INS 541(i)",
+    "category": "Raising Agent",
+    "purpose": "Releases leavening gas during baking for an airy, light crumb.",
+    "safetyLevel": "caution",
+    "warnings": "Aluminum-containing baking acid; limit cumulative aluminum exposure. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Aluminum-containing baking acid; limit cumulative aluminum exposure."
+  },
+  {
+    "name": "Silicon Dioxide (Silica)",
+    "alternativeNames": [
+      "E551",
+      "E 551",
+      "INS-551",
+      "INS551",
+      "Silicon Dioxide",
+      "Silica",
+      "Amorphous Silicon Dioxide"
+    ],
+    "insNumber": "INS 551",
+    "insCode": "INS 551",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Inert mineral powder preventing clumping in spices and creamers."
+  },
+  {
+    "name": "Calcium Silicate",
+    "alternativeNames": [
+      "E552",
+      "E 552",
+      "INS-552",
+      "INS552"
+    ],
+    "insNumber": "INS 552",
+    "insCode": "INS 552",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Inert moisture absorber in table salt."
+  },
+  {
+    "name": "Talc",
+    "alternativeNames": [
+      "E553(iii)",
+      "E 553(iii)",
+      "E553",
+      "INS 553",
+      "INS-553(iii)",
+      "INS553(iii)"
+    ],
+    "insNumber": "INS 553(iii)",
+    "insCode": "INS 553(iii)",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "caution",
+    "warnings": "Food-grade magnesium silicate glazing agent; must be asbestos-free. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Food-grade magnesium silicate glazing agent; must be asbestos-free."
+  },
+  {
+    "name": "Sodium Aluminosilicate",
+    "alternativeNames": [
+      "E554",
+      "E 554",
+      "INS-554",
+      "INS554"
+    ],
+    "insNumber": "INS 554",
+    "insCode": "INS 554",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "caution",
+    "warnings": "Contains aluminum; prefer silicon dioxide anti-caking blends. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Contains aluminum; prefer silicon dioxide anti-caking blends."
+  },
+  {
+    "name": "Bentonite",
+    "alternativeNames": [
+      "E558",
+      "E 558",
+      "INS-558",
+      "INS558"
+    ],
+    "insNumber": "INS 558",
+    "insCode": "INS 558",
+    "category": "Anti-caking Agent",
+    "purpose": "Absorbs trace moisture so spice mixes, salt, and powders stay free-flowing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural clarifying clay used in juices and oils."
+  },
+  {
+    "name": "Glucono Delta-Lactone",
+    "alternativeNames": [
+      "E575",
+      "E 575",
+      "INS-575",
+      "INS575"
+    ],
+    "insNumber": "INS 575",
+    "insCode": "INS 575",
+    "category": "Acidity Regulator",
+    "purpose": "Controls pH balance, tartness, and microbial stability in formulations.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Slow-release natural acidifier used in silken tofu and bakery."
+  },
+  {
+    "name": "Ferrous Gluconate",
+    "alternativeNames": [
+      "E579",
+      "E 579",
+      "INS-579",
+      "INS579"
+    ],
+    "insNumber": "INS 579",
+    "insCode": "INS 579",
+    "category": "Colour Retention Agent",
+    "purpose": "Preserves natural dark or vibrant tones during thermal processing.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Iron salt stabilizing black olive colour and adding iron."
+  },
+  {
+    "name": "Glutamic Acid",
+    "alternativeNames": [
+      "E620",
+      "E 620",
+      "INS-620",
+      "INS620"
+    ],
+    "insNumber": "INS 620",
+    "insCode": "INS 620",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural amino acid providing savoury umami taste."
+  },
+  {
+    "name": "Monosodium Glutamate (MSG)",
+    "alternativeNames": [
+      "E621",
+      "E 621",
+      "INS-621",
+      "INS621",
+      "Monosodium Glutamate",
+      "MSG",
+      "Ajinomoto",
+      "Chinese Salt",
+      "Vetsin"
+    ],
+    "insNumber": "INS 621",
+    "insCode": "INS 621",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "caution",
+    "warnings": "Widely approved umami enhancer; rare mild sensitivity in high empty-stomach doses. Moderate intake is advised for sensitive consumers.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Widely approved umami enhancer; rare mild sensitivity in high empty-stomach doses."
+  },
+  {
+    "name": "Monopotassium Glutamate",
+    "alternativeNames": [
+      "E622",
+      "E 622",
+      "INS-622",
+      "INS622"
+    ],
+    "insNumber": "INS 622",
+    "insCode": "INS 622",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "caution",
+    "warnings": "Low-sodium umami flavour enhancer. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-sodium umami flavour enhancer."
+  },
+  {
+    "name": "Calcium Diglutamate",
+    "alternativeNames": [
+      "E623",
+      "E 623",
+      "INS-623",
+      "INS623"
+    ],
+    "insNumber": "INS 623",
+    "insCode": "INS 623",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sodium-free glutamate salt."
+  },
+  {
+    "name": "Disodium Guanylate",
+    "alternativeNames": [
+      "E627",
+      "E 627",
+      "INS-627",
+      "INS627",
+      "GMP",
+      "Sodium Guanylate"
+    ],
+    "insNumber": "INS 627",
+    "insCode": "INS 627",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "caution",
+    "warnings": "Synergistic umami enhancer in instant noodles and chips; avoid if gout-prone. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Synergistic umami enhancer in instant noodles and chips; avoid if gout-prone."
+  },
+  {
+    "name": "Disodium Inosinate",
+    "alternativeNames": [
+      "E631",
+      "E 631",
+      "INS-631",
+      "INS631",
+      "IMP",
+      "Sodium Inosinate"
+    ],
+    "insNumber": "INS 631",
+    "insCode": "INS 631",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "caution",
+    "warnings": "Purine-based flavour booster; verify plant vs meat origin for vegetarian diets. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Purine-based flavour booster; verify plant vs meat origin for vegetarian diets."
+  },
+  {
+    "name": "Disodium 5'-Ribonucleotides",
+    "alternativeNames": [
+      "E635",
+      "E 635",
+      "INS-635",
+      "INS635",
+      "I+G",
+      "Disodium Ribonucleotides",
+      "5-Ribonucleotides"
+    ],
+    "insNumber": "INS 635",
+    "insCode": "INS 635",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "caution",
+    "warnings": "Blend of 627 and 631 common in masala seasonings; avoid if hyperuricemic. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Blend of 627 and 631 common in masala seasonings; avoid if hyperuricemic."
+  },
+  {
+    "name": "Glycine",
+    "alternativeNames": [
+      "E640",
+      "E 640",
+      "INS-640",
+      "INS640"
+    ],
+    "insNumber": "INS 640",
+    "insCode": "INS 640",
+    "category": "Flavour Enhancer",
+    "purpose": "Amplifies savoury umami depth without adding substantial salt.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Simple amino acid smoothing sweetener aftertaste."
+  },
+  {
+    "name": "Polydimethylsiloxane",
+    "alternativeNames": [
+      "E900a",
+      "E 900a",
+      "INS-900a",
+      "INS900a"
+    ],
+    "insNumber": "INS 900a",
+    "insCode": "INS 900a",
+    "category": "Antifoaming Agent",
+    "purpose": "Reduces surface foaming during frying, boiling, or bottling.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Prevents foaming in frying oils and jams at trace ppm levels."
+  },
+  {
+    "name": "Beeswax",
+    "alternativeNames": [
+      "E901",
+      "E 901",
+      "INS-901",
+      "INS901"
+    ],
+    "insNumber": "INS 901",
+    "insCode": "INS 901",
+    "category": "Glazing Agent",
+    "purpose": "Provides a protective glossy surface barrier on candies, chocolates, or fruits.",
+    "safetyLevel": "safe",
+    "warnings": "Natural honeybee wax coating candies and fruits; not vegan.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural honeybee wax coating candies and fruits; not vegan."
+  },
+  {
+    "name": "Candelilla Wax",
+    "alternativeNames": [
+      "E902",
+      "E 902",
+      "INS-902",
+      "INS902"
+    ],
+    "insNumber": "INS 902",
+    "insCode": "INS 902",
+    "category": "Glazing Agent",
+    "purpose": "Provides a protective glossy surface barrier on candies, chocolates, or fruits.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Plant-based desert shrub wax for vegan confections."
+  },
+  {
+    "name": "Carnauba Wax",
+    "alternativeNames": [
+      "E903",
+      "E 903",
+      "INS-903",
+      "INS903"
+    ],
+    "insNumber": "INS 903",
+    "insCode": "INS 903",
+    "category": "Glazing Agent",
+    "purpose": "Provides a protective glossy surface barrier on candies, chocolates, or fruits.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Plant palm wax giving glossy finish to coated chocolates."
+  },
+  {
+    "name": "Shellac",
+    "alternativeNames": [
+      "E904",
+      "E 904",
+      "INS-904",
+      "INS904",
+      "Confectioner Glaze",
+      "Lac Resin"
+    ],
+    "insNumber": "INS 904",
+    "insCode": "INS 904",
+    "category": "Glazing Agent",
+    "purpose": "Provides a protective glossy surface barrier on candies, chocolates, or fruits.",
+    "safetyLevel": "caution",
+    "warnings": "Resin secreted by lac insects; unsuitable for strict vegan or Jain diets. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Resin secreted by lac insects; unsuitable for strict vegan or Jain diets."
+  },
+  {
+    "name": "Microcrystalline Wax",
+    "alternativeNames": [
+      "E905c",
+      "E 905c",
+      "INS-905c",
+      "INS905c"
+    ],
+    "insNumber": "INS 905c",
+    "insCode": "INS 905c",
+    "category": "Glazing Agent",
+    "purpose": "Provides a protective glossy surface barrier on candies, chocolates, or fruits.",
+    "safetyLevel": "caution",
+    "warnings": "Mineral-derived chewing gum base and cheese rind wax. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Mineral-derived chewing gum base and cheese rind wax."
+  },
+  {
+    "name": "L-Cysteine",
+    "alternativeNames": [
+      "E920",
+      "E 920",
+      "INS-920",
+      "INS920"
+    ],
+    "insNumber": "INS 920",
+    "insCode": "INS 920",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "caution",
+    "warnings": "Dough conditioner; may be derived from animal/feather keratin unless certified vegan. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Dough conditioner; may be derived from animal/feather keratin unless certified vegan."
+  },
+  {
+    "name": "Azodicarbonamide",
+    "alternativeNames": [
+      "E927a",
+      "E 927a",
+      "INS-927a",
+      "INS927a"
+    ],
+    "insNumber": "INS 927a",
+    "insCode": "INS 927a",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "harmful",
+    "warnings": "Flour bleaching agent banned in many countries; avoid in packaged breads. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Flour bleaching agent banned in many countries; avoid in packaged breads."
+  },
+  {
+    "name": "Benzoyl Peroxide",
+    "alternativeNames": [
+      "E928",
+      "E 928",
+      "INS-928",
+      "INS928"
+    ],
+    "insNumber": "INS 928",
+    "insCode": "INS 928",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "caution",
+    "warnings": "Flour bleaching agent that destroys some flour carotenoids. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Flour bleaching agent that destroys some flour carotenoids."
+  },
+  {
+    "name": "Potassium Bromate",
+    "alternativeNames": [
+      "E924a",
+      "E 924a",
+      "INS-924a",
+      "INS924a",
+      "Bromate"
+    ],
+    "insNumber": "INS 924a",
+    "insCode": "INS 924a",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "harmful",
+    "warnings": "Banned by FSSAI in India due to carcinogenicity concerns. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Banned by FSSAI in India due to carcinogenicity concerns."
+  },
+  {
+    "name": "Nitrogen",
+    "alternativeNames": [
+      "E941",
+      "E 941",
+      "INS-941",
+      "INS941"
+    ],
+    "insNumber": "INS 941",
+    "insCode": "INS 941",
+    "category": "Packaging Gas",
+    "purpose": "Displaces oxygen inside sealed packs to keep snacks crisp and fresh.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Inert flushing gas keeping chips crisp and oxygen-free."
+  },
+  {
+    "name": "Nitrous Oxide",
+    "alternativeNames": [
+      "E942",
+      "E 942",
+      "INS-942",
+      "INS942"
+    ],
+    "insNumber": "INS 942",
+    "insCode": "INS 942",
+    "category": "Propellant",
+    "purpose": "Expels whipped creams or cooking sprays smoothly under safe pressure.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Whipping propellant for dairy cream dispensers."
+  },
+  {
+    "name": "Acesulfame Potassium (Ace-K)",
+    "alternativeNames": [
+      "E950",
+      "E 950",
+      "INS-950",
+      "INS950",
+      "Acesulfame Potassium",
+      "Ace-K",
+      "Acesulfame K"
+    ],
+    "insNumber": "INS 950",
+    "insCode": "INS 950",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Zero-calorie artificial sweetener; often paired with sucralose in diet drinks. Moderate intake is advised for sensitive consumers.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Zero-calorie artificial sweetener; often paired with sucralose in diet drinks."
+  },
+  {
+    "name": "Aspartame",
+    "alternativeNames": [
+      "E951",
+      "E 951",
+      "INS-951",
+      "INS951",
+      "NutraSweet",
+      "Equal"
+    ],
+    "insNumber": "INS 951",
+    "insCode": "INS 951",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Artificial sweetener; unsafe for people with phenylketonuria (PKU). Moderate intake is advised for sensitive consumers.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Artificial sweetener; unsafe for people with phenylketonuria (PKU)."
+  },
+  {
+    "name": "Cyclamates",
+    "alternativeNames": [
+      "E952",
+      "E 952",
+      "INS-952",
+      "INS952"
+    ],
+    "insNumber": "INS 952",
+    "insCode": "INS 952",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "harmful",
+    "warnings": "Artificial sweetener banned in several countries; avoid regular consumption. Avoid frequent intake, especially for children, pregnant individuals, and sensitive groups.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Artificial sweetener banned in several countries; avoid regular consumption."
+  },
+  {
+    "name": "Isomalt",
+    "alternativeNames": [
+      "E953",
+      "E 953",
+      "INS-953",
+      "INS953"
+    ],
+    "insNumber": "INS 953",
+    "insCode": "INS 953",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — Codex Alimentarius General Standard for Food Additives (GSFA)",
+    "lastReviewed": "2026-01-15",
+    "note": "Tooth-friendly sugar alcohol for sugar-free lozenges."
+  },
+  {
+    "name": "Saccharin",
+    "alternativeNames": [
+      "E954",
+      "E 954",
+      "INS-954",
+      "INS954"
+    ],
+    "insNumber": "INS 954",
+    "insCode": "INS 954",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Oldest artificial sweetener; bitter metallic aftertaste and regulated ADI. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Oldest artificial sweetener; bitter metallic aftertaste and regulated ADI."
+  },
+  {
+    "name": "Sucralose",
+    "alternativeNames": [
+      "E955",
+      "E 955",
+      "INS-955",
+      "INS955",
+      "Splenda"
+    ],
+    "insNumber": "INS 955",
+    "insCode": "INS 955",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Chlorinated sugar sweetener; avoid high-heat baking and excess daily use. Moderate intake is advised for sensitive consumers.",
+    "source": "EFSA — Panel on Food Additives and Flavourings (FAF) Re-evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Chlorinated sugar sweetener; avoid high-heat baking and excess daily use."
+  },
+  {
+    "name": "Thaumatin",
+    "alternativeNames": [
+      "E957",
+      "E 957",
+      "INS-957",
+      "INS957"
+    ],
+    "insNumber": "INS 957",
+    "insCode": "INS 957",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural sweet-tasting West African fruit protein."
+  },
+  {
+    "name": "Steviol Glycosides (Stevia)",
+    "alternativeNames": [
+      "E960",
+      "E 960",
+      "INS-960",
+      "INS960",
+      "Steviol Glycosides",
+      "Stevia",
+      "Stevia Leaf Extract",
+      "Rebaudioside A"
+    ],
+    "insNumber": "INS 960",
+    "insCode": "INS 960",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "WHO — JECFA International Food Additives Evaluation",
+    "lastReviewed": "2026-01-15",
+    "note": "Plant-derived zero-calorie sweetener from Stevia leaves."
+  },
+  {
+    "name": "Neotame",
+    "alternativeNames": [
+      "E961",
+      "E 961",
+      "INS-961",
+      "INS961"
+    ],
+    "insNumber": "INS 961",
+    "insCode": "INS 961",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Ultra-potent aspartame derivative; low exposure needed. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Ultra-potent aspartame derivative; low exposure needed."
+  },
+  {
+    "name": "Maltitol",
+    "alternativeNames": [
+      "E965",
+      "E 965",
+      "INS-965",
+      "INS965",
+      "Maltitol Syrup"
+    ],
+    "insNumber": "INS 965",
+    "insCode": "INS 965",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Sugar alcohol raising blood glucose more than erythritol; can cause GI distress. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Sugar alcohol raising blood glucose more than erythritol; can cause GI distress."
+  },
+  {
+    "name": "Lactitol",
+    "alternativeNames": [
+      "E966",
+      "E 966",
+      "INS-966",
+      "INS966"
+    ],
+    "insNumber": "INS 966",
+    "insCode": "INS 966",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "caution",
+    "warnings": "Lactose-derived sugar alcohol; note dairy origin. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Lactose-derived sugar alcohol; note dairy origin."
+  },
+  {
+    "name": "Xylitol",
+    "alternativeNames": [
+      "E967",
+      "E 967",
+      "INS-967",
+      "INS967"
+    ],
+    "insNumber": "INS 967",
+    "insCode": "INS 967",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Low-glycemic birch/corn polyol beneficial for dental health; toxic to dogs."
+  },
+  {
+    "name": "Erythritol",
+    "alternativeNames": [
+      "E968",
+      "E 968",
+      "INS-968",
+      "INS968"
+    ],
+    "insNumber": "INS 968",
+    "insCode": "INS 968",
+    "category": "Sweetener",
+    "purpose": "Provides sweetness with fewer calories or lower glycaemic load than sucrose.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Zero-calorie fermented polyol gentle on digestion; moderate extreme doses."
+  },
+  {
+    "name": "Quillaia Extract",
+    "alternativeNames": [
+      "E999",
+      "E 999",
+      "INS-999",
+      "INS999"
+    ],
+    "insNumber": "INS 999",
+    "insCode": "INS 999",
+    "category": "Foaming Agent",
+    "purpose": "Creates stable foam head in root beers, beverages, and whipped mixes.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Natural soapbark extract foaming agent for root beers."
+  },
+  {
+    "name": "Alpha-Amylase",
+    "alternativeNames": [
+      "E1100",
+      "E 1100",
+      "INS-1100",
+      "INS1100",
+      "Amylase",
+      "Fungal Alpha-Amylase"
+    ],
+    "insNumber": "INS 1100",
+    "insCode": "INS 1100",
+    "category": "Flour Treatment Agent",
+    "purpose": "Improves dough elasticity, mixing tolerance, or flour baking performance.",
+    "safetyLevel": "safe",
+    "warnings": "No specific warnings at permitted Good Manufacturing Practice (GMP) levels.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Digestive starch enzyme inactivated during baking."
+  },
+  {
+    "name": "Propylene Glycol",
+    "alternativeNames": [
+      "E1520",
+      "E 1520",
+      "INS-1520",
+      "INS1520",
+      "PG",
+      "Propane-1,2-Diol"
+    ],
+    "insNumber": "INS 1520",
+    "insCode": "INS 1520",
+    "category": "Carrier",
+    "purpose": "Dissolves and disperses concentrated flavourings or colours evenly.",
+    "safetyLevel": "caution",
+    "warnings": "Flavouring solvent; regulated daily limit in baked goods and drinks. Moderate intake is advised for sensitive consumers.",
+    "source": "FSSAI — Food Safety and Standards (Food Products Standards & Food Additives) Regulations, 2011",
+    "lastReviewed": "2026-01-15",
+    "note": "Flavouring solvent; regulated daily limit in baked goods and drinks."
+  }
+]
