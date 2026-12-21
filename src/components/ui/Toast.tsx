@@ -38,7 +38,7 @@ export function Toast({ message, tone = 'success', onDismiss, inline = false }: 
           className={
             inline
               ? `flex items-center justify-between gap-3 rounded-xl border px-4 py-3 text-sm font-medium ${toneClasses}`
-              : `fixed bottom-20 right-4 z-50 flex max-w-sm items-center gap-2.5 rounded-xl border px-4 py-3 text-sm font-medium shadow-lg backdrop-blur-md md:bottom-6 ${toneClasses}`
+              : `fixed bottom-24 right-4 z-50 flex max-w-sm items-center gap-2.5 rounded-xl border px-4 py-3 text-sm font-medium shadow-lg backdrop-blur-md lg:bottom-6 ${toneClasses}`
           }
         >
           <div className="flex items-center gap-2.5">

@@ -39,6 +39,7 @@ import { NutritionBars } from '../components/NutritionBars';
 import { PackDatesBlock } from '../components/PackDatesBlock';
 import { ProductImage } from '../components/ProductImage';
 import { ResultActionsBar } from '../components/ResultActionsBar';
+import { ResultBento, VerdictBadge } from '../components/ResultBento';
 import { SpokenSummaryCard } from '../components/SpokenSummaryCard';
 import { Badge, Button, Card, Input, Modal, Skeleton, Toast } from '../components/ui';
 import { WhyThisScorePanel } from '../components/WhyThisScorePanel';
@@ -572,8 +573,9 @@ function ResultPage({
               transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
               className="grid grid-cols-1 gap-6 lg:grid-cols-3"
             >
-              <Card className="flex items-center justify-center p-6 sm:p-8">
+              <Card className="flex flex-col items-center justify-center gap-4 p-6 sm:p-8">
                 <HealthScoreGauge score={scoreResult.score} />
+                <VerdictBadge score={scoreResult.score} />
               </Card>
 
           <Card className="flex flex-col justify-between gap-5 p-6 lg:col-span-2">
@@ -765,6 +767,9 @@ function ResultPage({
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* Bento: sugar/sodium/fat bars, additive cards, healthier swap, marketing trap alert */}
+        <ResultBento product={product} claimFlags={claimFlags} alternatives={alternatives} />
 
         {/* Transparent Explainable Score Breakdown */}
         <WhyThisScorePanel scoreResult={scoreResult} />
@@ -1171,7 +1176,7 @@ function ResultPage({
 
         {/* Healthier Alternatives Carousel with Product Images */}
         {alternatives.length > 0 && (
-          <Card className="p-6" data-testid="healthier-alternatives-card">
+          <Card id="healthier-alternatives" className="scroll-mt-28 p-6" data-testid="healthier-alternatives-card">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/12 text-primary">
@@ -1395,7 +1400,7 @@ function ResultPage({
       </div>
 
       {/* Sticky Bottom Action Bar */}
-      <div className="sticky bottom-20 z-30 mt-6 px-3 sm:px-6 md:bottom-4">
+      <div className="sticky bottom-24 z-30 mt-6 px-3 sm:px-6 lg:bottom-4">
         <div className="glass-pill-nav mx-auto flex max-w-[1200px] items-center justify-between gap-3 rounded-full px-4 py-2.5">
           <div className="flex min-w-0 items-center gap-2.5">
             <Badge

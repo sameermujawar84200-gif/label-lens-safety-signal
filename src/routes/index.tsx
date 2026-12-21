@@ -22,7 +22,7 @@ import { motion } from 'motion/react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from '@tanstack/react-router';
-import { HeroPhoneMockup } from '../components/HeroPhoneMockup';
+import { SmartScannerCard } from '../components/SmartScannerCard';
 import { ProductImage } from '../components/ProductImage';
 import {
   Accordion,
@@ -179,7 +179,7 @@ function LandingPage() {
   return (
     <div className="overflow-x-clip">
       {/* 1. Hero with dotted grid, blurred radial glow blobs, gradient keyword & tilted browser mockup */}
-      <section className="relative dotted-grid-bg border-b border-border pb-14 pt-12 sm:pb-20 sm:pt-16 lg:pb-24 lg:pt-20">
+      <section className="relative dotted-grid-bg border-b border-border pb-12 pt-8 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-20">
         <div
           aria-hidden="true"
           className="radial-glow-emerald pointer-events-none absolute -left-24 top-0 h-[420px] w-[420px] rounded-full blur-3xl"
@@ -190,7 +190,7 @@ function LandingPage() {
         />
 
         <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <motion.div
                 initial={{ opacity: 0, y: 12 }}
@@ -206,7 +206,7 @@ function LandingPage() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
-                className="mt-5 font-display text-[38px] font-extrabold leading-[1.06] tracking-[-0.035em] text-foreground sm:text-[52px] lg:text-[64px]"
+                className="mt-5 font-display text-[34px] font-extrabold leading-[1.06] tracking-[-0.035em] text-foreground sm:text-[52px] lg:text-[64px]"
               >
                 Know what&apos;s{' '}
                 <span className="gradient-text-brand">really inside</span>{' '}
@@ -222,30 +222,10 @@ function LandingPage() {
                 {t('landing.heroSubtitle')}
               </motion.p>
 
-              <motion.div
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, delay: 0.16, ease: [0.16, 1, 0.3, 1] }}
-                className="mt-8 flex flex-wrap items-center gap-3.5"
-              >
-                <Link
-                  to="/scan"
-                  className="bg-gradient-brand inline-flex h-12 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] px-6 text-sm font-semibold text-white shadow-[var(--shadow-glow-primary)] transition-all hover:shadow-[var(--shadow-glow-primary)] active:scale-[0.97]"
-                >
-                  <span>Scan a product</span>
-                  <ArrowRight className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
-                </Link>
-                <a
-                  href="#interactive-demo"
-                  className="inline-flex h-12 shrink-0 items-center gap-2 whitespace-nowrap rounded-[12px] border border-border bg-card px-6 text-sm font-semibold text-foreground card-soft-shadow transition-all hover:border-primary/40 hover:bg-muted/60 active:scale-[0.97]"
-                >
-                  <span>Try demo</span>
-                </a>
-              </motion.div>
             </div>
 
             <div className="lg:col-span-6">
-              <HeroPhoneMockup />
+              <SmartScannerCard />
             </div>
           </div>
 

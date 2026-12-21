@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { ChangeEvent, FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { takePendingScanUpload } from '../utils/pendingScanUpload';
 import { useNavigate } from '@tanstack/react-router';
 import { BarcodeScanner } from '../components/BarcodeScanner';
 import { CameraCapture } from '../components/CameraCapture';
@@ -800,6 +801,16 @@ function ScanPage({ onScanComplete, defaultHealthGoal, onLoadDemoSuite }: ScanPa
     onScanComplete(product);
     navigate({ to: '/result/{-$id}', params: { id: product.id }, state: { result: product } });
   };
+
+  // Photos chosen on the home scanner card start reading straight away.
+  useEffect(() => {
+    const files = takePendingScanUpload();
+    if (files.length === 0) return;
+    setMode('upload');
+    setFileName(files[0].fileName);
+    void processCapturedImages(files.map((f) => f.dataUrl));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const stepOrder: ProcessingStep[] = ['detecting', 'reading', 'fssai', 'scoring'];
   const currentStepIdx = stepOrder.indexOf(processingStep);
