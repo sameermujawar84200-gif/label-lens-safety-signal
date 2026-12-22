@@ -284,7 +284,7 @@ function LandingPage() {
       </section>
 
       {/* 4. How It Works: 3 numbered steps with connecting line */}
-      <section className="border-y border-border bg-muted/40 py-14 dark:bg-muted/20 lg:py-24">
+      <section className="border-y border-border bg-section-sand py-14 lg:py-24">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
           <FadeUp className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold text-primary">Simple workflow</p>
@@ -466,7 +466,7 @@ function LandingPage() {
       </section>
 
       {/* 6. Problem, Solution & Impact with Animated Stat Cards */}
-      <section className="border-y border-border bg-muted/40 py-14 dark:bg-muted/20 lg:py-24">
+      <section className="border-y border-border bg-section-mint py-14 lg:py-24">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
           <FadeUp className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold text-primary">
@@ -609,7 +609,7 @@ function LandingPage() {
       </section>
 
       {/* 8. Why It Matters for India */}
-      <section className="border-y border-border bg-muted/40 py-14 dark:bg-muted/20 lg:py-24">
+      <section className="border-y border-border bg-section-mint py-14 lg:py-24">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
           <FadeUp className="max-w-2xl">
             <p className="text-xs font-semibold text-primary">
@@ -630,18 +630,21 @@ function LandingPage() {
                 title: t('elevation.indiaCards.fssaiTitle'),
                 body: t('elevation.indiaCards.fssaiBody'),
                 tag: '890* · FSSAI',
+                tint: 'bg-badge-mint text-badge-mint-foreground',
               },
               {
                 icon: Languages,
                 title: t('elevation.indiaCards.langTitle'),
                 body: t('elevation.indiaCards.langBody'),
                 tag: 'EN · HI · MR',
+                tint: 'bg-badge-amber text-badge-amber-foreground',
               },
               {
                 icon: AlertOctagon,
                 title: t('elevation.indiaCards.dietTitle'),
                 body: t('elevation.indiaCards.dietBody'),
                 tag: 'Veg · Vegan · Jain',
+                tint: 'bg-badge-coral text-badge-coral-foreground',
               },
             ].map((item) => {
               const Icon = item.icon;
@@ -649,7 +652,7 @@ function LandingPage() {
                 <StaggerItem key={item.tag}>
                   <Card interactive className="flex h-full flex-col justify-between p-7">
                     <div>
-                      <div className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-primary/10 text-primary">
+                      <div className={`flex h-11 w-11 items-center justify-center rounded-[14px] ${item.tint}`}>
                         <Icon className="h-5 w-5" strokeWidth={1.9} aria-hidden="true" />
                       </div>
                       <h3 className="mt-5 font-display text-lg font-bold text-foreground">
@@ -670,6 +673,7 @@ function LandingPage() {
         </div>
       </section>
 
+      <div className="border-b border-border bg-section-sand">
       {/* 9. Built With Strip */}
       <section className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 lg:py-16">
         <p className="text-center text-xs font-semibold text-muted-foreground">
@@ -791,6 +795,7 @@ function LandingPage() {
           <span>{t('elevation.trustDisclaimerShort')}</span>
         </div>
       </section>
+      </div>
     </div>
   );
 }

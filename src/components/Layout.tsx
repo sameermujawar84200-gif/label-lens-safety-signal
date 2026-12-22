@@ -15,7 +15,7 @@ interface LayoutProps {
 
 export function Layout({ theme, onToggleTheme, onOpenCommandPalette, children }: LayoutProps) {
   return (
-    <div className="isolate relative flex min-h-dvh flex-col overflow-x-clip bg-background text-foreground transition-colors duration-200">
+    <div className="isolate relative flex min-h-dvh flex-col overflow-x-clip app-warm-bg text-foreground transition-colors duration-200">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[12px] focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-primary-foreground"

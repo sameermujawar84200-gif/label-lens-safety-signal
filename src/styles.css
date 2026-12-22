@@ -86,7 +86,15 @@
 
   --color-emerald-brand: var(--primary-glow);
   --color-emerald-deep: oklch(0.38 0.07 168);
-  --color-canvas-light: oklch(0.985 0.002 247.839);
+  --color-canvas-light: oklch(0.989 0.006 84.6);
+  --color-section-mint: var(--section-mint);
+  --color-section-sand: var(--section-sand);
+  --color-badge-mint: var(--badge-mint);
+  --color-badge-mint-foreground: var(--badge-mint-foreground);
+  --color-badge-amber: var(--badge-amber);
+  --color-badge-amber-foreground: var(--badge-amber-foreground);
+  --color-badge-coral: var(--badge-coral);
+  --color-badge-coral-foreground: var(--badge-coral-foreground);
   --color-canvas-dark: oklch(0.17 0.02 170);
   --color-surface-dark: oklch(0.21 0.022 170);
 }
@@ -94,22 +102,34 @@
 :root {
   --radius: 0.75rem;
 
-  /* Canvas #F9FAFB, cards white, borders #E5E7EB, slate ink #0F172A, emerald #059669, mint #ECFDF5 */
-  --background: oklch(0.985 0.002 247.839);
-  --foreground: oklch(0.208 0.042 265.755);
+  /* Warm food-tech canvas: ivory cream #FDFBF7 into peach #FDF3EB, white cards, warm border #EFE6DD,
+     charcoal ink #1E293B, emerald buttons #10B981 */
+  --background: oklch(0.989 0.006 84.6);
+  --canvas-peach: oklch(0.97 0.015 61.3);
+  --blob-emerald: oklch(0.95 0.051 163.1);
+  --blob-apricot: oklch(0.954 0.037 75.2);
+  --section-mint: oklch(0.969 0.011 158.8);
+  --section-sand: oklch(0.969 0.012 79.8);
+  --badge-mint: oklch(0.95 0.051 163.1);
+  --badge-mint-foreground: oklch(0.432 0.095 166.913);
+  --badge-amber: oklch(0.962 0.058 95.6);
+  --badge-amber-foreground: oklch(0.473 0.137 46.201);
+  --badge-coral: oklch(0.925 0.045 25.3);
+  --badge-coral-foreground: oklch(0.5 0.17 27);
+  --foreground: oklch(0.279 0.037 260);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.279 0.037 260);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
 
   --primary: oklch(0.596 0.145 163.225);
   --primary-foreground: oklch(1 0 0);
-  --primary-glow: oklch(0.696 0.17 162.48);
+  --primary-glow: oklch(0.696 0.149 162.5);
   --primary-deep: oklch(0.508 0.118 165.612);
 
-  --secondary: oklch(0.967 0.003 264.542);
+  --secondary: oklch(0.955 0.012 75.4);
   --secondary-foreground: oklch(0.279 0.041 260.031);
-  --muted: oklch(0.967 0.003 264.542);
+  --muted: oklch(0.955 0.012 75.4);
   --muted-foreground: oklch(0.47 0.043 257.3);
   --accent: oklch(0.979 0.021 166.113);
   --accent-foreground: oklch(0.432 0.095 166.913);
@@ -120,8 +140,8 @@
   --destructive: oklch(0.61 0.21 25);
   --destructive-foreground: oklch(1 0 0);
 
-  --border: oklch(0.928 0.006 264.531);
-  --input: oklch(0.872 0.01 258.338);
+  --border: oklch(0.93 0.016 67.6);
+  --input: oklch(0.889 0.021 67.6);
   --ring: oklch(0.596 0.145 163.225);
 
   --safe: oklch(0.627 0.17 149.2);
@@ -140,19 +160,19 @@
   --unverified-soft: oklch(0.968 0.007 247.896);
   --unverified-foreground: oklch(0.372 0.044 257.287);
 
-  --gradient-brand: linear-gradient(135deg, var(--primary) 0%, var(--primary-deep) 100%);
-  --gradient-brand-strong: linear-gradient(135deg, var(--primary-deep) 0%, oklch(0.432 0.095 166.913) 100%);
+  --gradient-brand: linear-gradient(135deg, var(--primary-glow) 0%, var(--primary) 100%);
+  --gradient-brand-strong: linear-gradient(135deg, var(--primary) 0%, var(--primary-deep) 100%);
   --gradient-mint: linear-gradient(160deg, var(--mint) 0%, var(--card) 70%);
 
   --shadow-soft:
-    0 1px 2px oklch(0.208 0.042 265.755 / 0.04), 0 10px 30px -14px oklch(0.208 0.042 265.755 / 0.12);
-  --shadow-soft-sm: 0 1px 2px oklch(0.208 0.042 265.755 / 0.08);
+    0 1px 2px oklch(0.36 0.05 60 / 0.04), 0 10px 30px -14px oklch(0.36 0.05 60 / 0.12);
+  --shadow-soft-sm: 0 1px 2px oklch(0.36 0.05 60 / 0.08);
   --shadow-soft-hover:
-    0 2px 6px oklch(0.208 0.042 265.755 / 0.05), 0 22px 44px -18px oklch(0.508 0.118 165.612 / 0.26);
+    0 2px 6px oklch(0.36 0.05 60 / 0.05), 0 22px 44px -18px oklch(0.508 0.118 165.612 / 0.26);
   --shadow-float:
-    0 1px 2px oklch(0.208 0.042 265.755 / 0.05), 0 24px 60px -24px oklch(0.208 0.042 265.755 / 0.22);
+    0 1px 2px oklch(0.36 0.05 60 / 0.05), 0 24px 60px -24px oklch(0.36 0.05 60 / 0.22);
   --shadow-nav:
-    0 1px 2px oklch(0.208 0.042 265.755 / 0.06), 0 18px 40px -12px oklch(0.208 0.042 265.755 / 0.28);
+    0 1px 2px oklch(0.36 0.05 60 / 0.06), 0 18px 40px -12px oklch(0.36 0.05 60 / 0.28);
   --shadow-glow-primary: 0 10px 26px -10px oklch(0.596 0.145 163.225 / 0.6);
 }
 
@@ -178,6 +198,19 @@
   --mint: oklch(0.26 0.04 165);
   --mint-strong: oklch(0.32 0.06 165);
   --mint-foreground: oklch(0.9 0.09 162);
+  --canvas-peach: oklch(0.19 0.02 150);
+  --blob-emerald: oklch(0.3 0.06 163);
+  --blob-apricot: oklch(0.28 0.04 70);
+  --section-mint: oklch(0.2 0.025 165);
+  --section-sand: oklch(0.2 0.015 90);
+  --badge-mint: oklch(0.32 0.06 165);
+  --badge-mint-foreground: oklch(0.9 0.09 162);
+  --badge-amber: oklch(0.3 0.055 80);
+  --badge-amber-foreground: oklch(0.9 0.1 88);
+  --badge-coral: oklch(0.29 0.07 24);
+  --badge-coral-foreground: oklch(0.87 0.08 22);
+  --gradient-brand: linear-gradient(135deg, var(--primary) 0%, var(--primary-deep) 100%);
+  --gradient-brand-strong: linear-gradient(135deg, var(--primary-deep) 0%, oklch(0.5 0.11 165) 100%);
   --gradient-mint: linear-gradient(160deg, var(--mint) 0%, var(--card) 70%);
 
   --destructive: oklch(0.66 0.2 25);
@@ -257,6 +290,25 @@
 .app-canvas-bg,
 .health-mesh-bg {
   background-color: var(--background);
+}
+
+/* Warm cream-to-peach page canvas with soft emerald and apricot glows */
+.app-warm-bg {
+  background-color: var(--background);
+  background-image: linear-gradient(165deg, var(--background) 0%, var(--canvas-peach) 100%);
+}
+
+.app-warm-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(42rem 42rem at 8% 6%, color-mix(in oklab, var(--blob-emerald) 85%, transparent) 0%, transparent 62%),
+    radial-gradient(40rem 40rem at 96% 22%, color-mix(in oklab, var(--blob-apricot) 95%, transparent) 0%, transparent 62%),
+    radial-gradient(36rem 36rem at 12% 96%, color-mix(in oklab, var(--blob-apricot) 85%, transparent) 0%, transparent 60%),
+    radial-gradient(34rem 34rem at 88% 92%, color-mix(in oklab, var(--blob-emerald) 70%, transparent) 0%, transparent 60%);
 }
 
 .app-dot-overlay,

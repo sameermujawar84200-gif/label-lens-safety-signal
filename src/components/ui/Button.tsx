@@ -20,7 +20,7 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          'bg-primary text-primary-foreground shadow-[var(--shadow-glow-primary)] hover:brightness-95',
+          'bg-primary-glow text-primary-foreground shadow-[var(--shadow-glow-primary)] hover:brightness-95',
         gradient:
           'bg-gradient-brand text-white shadow-[var(--shadow-glow-primary)] hover:shadow-[var(--shadow-glow-primary)]',
         secondary:
