@@ -297,7 +297,7 @@ export function ChatAssistant({ history, profile }: ChatAssistantProps) {
           onClick={() => setOpen(true)}
           aria-label={t('chat.fabLabel')}
           data-testid="chat-assistant-fab"
-          className="bg-gradient-brand fixed bottom-40 right-4 z-40 inline-flex h-12 w-12 cursor-pointer items-center justify-center gap-2 rounded-full text-primary-foreground sm:h-11 sm:w-auto sm:px-4 shadow-[var(--shadow-glow-primary)] transition-transform duration-150 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:bottom-5 md:right-5"
+          className="bg-gradient-brand fixed bottom-40 right-4 z-40 inline-flex h-12 w-12 cursor-pointer items-center justify-center gap-2 rounded-full text-primary-foreground sm:h-11 sm:w-auto sm:px-4 shadow-[var(--shadow-glow-primary)] transition-transform duration-150 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring lg:bottom-5 lg:right-5"
         >
           <MessageSquareText className="h-4 w-4 shrink-0" strokeWidth={1.9} aria-hidden="true" />
           

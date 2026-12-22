@@ -81,7 +81,8 @@ export function SmartScannerCard({ className }: { className?: string }) {
     setIsReading(false);
     if (images.length === 0) return;
     setPendingScanUpload(images);
-    navigate({ to: '/scan', search: { mode: 'upload' } });
+    // No mode in the URL: the scan page's mode effect would reset the stage to the input form.
+    navigate({ to: '/scan' });
   };
 
   const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {

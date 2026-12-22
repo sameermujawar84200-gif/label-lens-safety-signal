@@ -39,7 +39,7 @@ export function PWAInstallBanner() {
           exit={{ opacity: 0, y: 16 }}
           transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
           aria-label={t('elevation.pwaBannerTitle')}
-          className="fixed bottom-24 left-4 right-4 z-40 mx-auto max-w-md rounded-[20px] border border-border bg-card/95 p-4 card-soft-shadow backdrop-blur-md md:bottom-5 md:left-5 md:right-auto md:mx-0"
+          className="fixed bottom-24 left-4 right-4 z-40 mx-auto max-w-md rounded-[20px] border border-border bg-card/95 p-4 card-soft-shadow backdrop-blur-md lg:bottom-5 lg:left-5 lg:right-auto lg:mx-0"
         >
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-start gap-3">
